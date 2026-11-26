@@ -65,57 +65,24 @@
 
 ## Video Render Demo
 
-<table>
-  <tr>
-    <td width="38%" align="center" valign="middle">
-      <a href="https://github.com/filan214/f1-2026-procedural-film/releases/download/v1.0/modeswitch_master.mp4" title="Watch / Download Full 1080×1920 30fps Master with Stereo Audio">
-        <img src="board/modeswitch_demo.gif" alt="MODE SWITCH — 12.8s seamless looping Cycles render preview (15 fps)" width="100%" />
-      </a>
-      <br />
-      <sub><strong>Live 12.8 s Seamless Loop Preview</strong> (<code>288 × 512</code>, 15 fps)<br />Click preview to download full <code>1080 × 1920</code> 30 fps master with stereo audio</sub>
-    </td>
-    <td width="62%" valign="middle">
-      <h3>Full-Resolution Video Renders (With 48 kHz Stereo Audio)</h3>
-      <p>
-        GitHub README previews cannot play audio inline — click any master cut below to watch or download the full <strong><code>1080 × 1920</code> · 30 fps · BT.709 H.264</strong> renders with procedural stereo sound (<code>−14.0 LUFS</code>):
-      </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Cut</th>
-            <th>Spec</th>
-            <th>Watch / Download</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Archival Master</strong></td>
-            <td><code>1080×1920</code> · 30 fps · CRF 15 · HUD + Audio (<code>11.4 MB</code>)</td>
-            <td><a href="https://github.com/filan214/f1-2026-procedural-film/releases/download/v1.0/modeswitch_master.mp4">Direct MP4</a> · <a href="deliver/modeswitch_master.mp4">Repo</a></td>
-          </tr>
-          <tr>
-            <td><strong>Social / Reels</strong></td>
-            <td><code>1080×1920</code> · 30 fps · 2-Pass 16 Mb/s · HUD + Audio (<code>26.0 MB</code>)</td>
-            <td><a href="https://github.com/filan214/f1-2026-procedural-film/releases/download/v1.0/modeswitch_ig.mp4">Direct MP4</a> · <a href="deliver/modeswitch_ig.mp4">Repo</a></td>
-          </tr>
-          <tr>
-            <td><strong>Clean Cut</strong></td>
-            <td><code>1080×1920</code> · 30 fps · CRF 15 · Textless + Audio (<code>11.3 MB</code>)</td>
-            <td><a href="https://github.com/filan214/f1-2026-procedural-film/releases/download/v1.0/modeswitch_clean.mp4">Direct MP4</a> · <a href="deliver/modeswitch_clean.mp4">Repo</a></td>
-          </tr>
-          <tr>
-            <td><strong>Timing Review</strong></td>
-            <td><code>432×768</code> · 5 fps · 64 Checkpoint Frames + Audio (<code>1.3 MB</code>)</td>
-            <td><a href="board/modeswitch_motion_review.mp4">Repo MP4</a></td>
-          </tr>
-        </tbody>
-      </table>
-      <p>
-        <sub>Every video stream is verified by <code>ffprobe</code> &amp; <code>scripts/film_qa.py</code> for exact <code>384</code>-frame / <code>12.800000 s</code> duration, identical SHA-256 AAC audio payload, and <code>0</code> WCAG flash violations.</sub>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/filan214/f1-2026-procedural-film/releases/download/v1.0/modeswitch_master.mp4" title="Watch / Download Full 1080×1920 30fps Master with 48 kHz Stereo Audio">
+    <img src="board/modeswitch_demo.gif" alt="MODE SWITCH — Full-width 3-act Cycles render demo covering all 384 frames at 15 fps" width="100%" />
+  </a>
+  <br />
+  <sub><strong>Live 3-Act Render Preview</strong> (<code>824 × 542</code>, 15 fps — all <code>384</code> frames playing in parallel across Straight/Laser Section, Apex/Deploy, and Straight Mode/Return). Click preview to watch or download the full <code>1080 × 1920</code> · 30 fps master with 48 kHz stereo audio.</sub>
+</p>
+
+| Full-Resolution Render Cut | Specification | Audio | Watch / Download |
+|---|---|---|---|
+| **Archival Master** | `1080 × 1920` · 30 fps · H.264 High (`CRF 15`, `6.80 Mb/s`) · HUD + Telemetry (`11.4 MB`) | `48 kHz` Stereo AAC (`−14.0 LUFS`) | [Direct MP4](https://github.com/filan214/f1-2026-procedural-film/releases/download/v1.0/modeswitch_master.mp4) · [Repo](deliver/modeswitch_master.mp4) |
+| **Social / Reels Release** | `1080 × 1920` · 30 fps · H.264 High (2-pass `15.91 Mb/s`) · HUD + Telemetry (`26.0 MB`) | `48 kHz` Stereo AAC (`−14.0 LUFS`) | [Direct MP4](https://github.com/filan214/f1-2026-procedural-film/releases/download/v1.0/modeswitch_ig.mp4) · [Repo](deliver/modeswitch_ig.mp4) |
+| **Clean Textless Cut** | `1080 × 1920` · 30 fps · H.264 High (`CRF 15`, `6.73 Mb/s`) · Pure Cycles Plates (`11.3 MB`) | `48 kHz` Stereo AAC (`−14.0 LUFS`) | [Direct MP4](https://github.com/filan214/f1-2026-procedural-film/releases/download/v1.0/modeswitch_clean.mp4) · [Repo](deliver/modeswitch_clean.mp4) |
+| **Timing Review** | `432 × 768` · 5 fps · 64 Checkpoint Frames + HUD (`1.3 MB`) | `48 kHz` Stereo AAC | [Repo MP4](board/modeswitch_motion_review.mp4) |
+
+<sub>Every video stream is verified by <code>ffprobe</code> &amp; <code>scripts/film_qa.py</code> for exact <code>384</code>-frame / <code>12.800000 s</code> duration, identical SHA-256 AAC audio payload, and <code>0</code> WCAG flash violations.</sub>
+
+<br />
 
 <p align="center">
   <img src="board/extremes.png" alt="MODE SWITCH — Seven key production checkpoints across the 12.8-second seamless loop" width="100%" /><br />
