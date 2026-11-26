@@ -1,0 +1,14 @@
+{
+  "device": [
+    "NVIDIA GeForce RTX 3060 Laptop GPU"
+  ],
+  "proxy_faces": 200000,
+  "view": "Khronos PBR Neutral",
+  "times_s": {
+    "cube": 3.247,
+    "proxy": 1.524,
+    "proxy_full": 5.003,
+    "proxy_hook": 17.64
+  },
+  "proxy_sequence_hours": 0.6179
+}

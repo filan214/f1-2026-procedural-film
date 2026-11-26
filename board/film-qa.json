@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "general_flash": true,
+  "seam": true,
+  "compression_and_hud": true,
+  "general_flash_pairs_per_second": 0,
+  "endpoint_image_mae_8bit": 0.0485,
+  "contact_sheet": "final-contact.png",
+  "check_render": "renders/check/0384.png",
+  "reports": [
+    "film-qa-encodes.json",
+    "film-qa-flash.json",
+    "film-qa-seam.json",
+    "compression-qa.json"
+  ]
+}

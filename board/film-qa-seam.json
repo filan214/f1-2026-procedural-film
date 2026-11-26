@@ -1,0 +1,900 @@
+{
+  "passed": true,
+  "pair_comparisons": [
+    {
+      "frames": [
+        382,
+        383
+      ],
+      "mae_display_rgb_8bit": 1.5499,
+      "p99_linear_y_abs_error": 0.09771,
+      "psnr_db": 29.436,
+      "landmarks": {
+        "nose": {
+          "from_xy": [
+            540.0,
+            187.759
+          ],
+          "to_xy": [
+            540.0,
+            187.759
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              540.0,
+              187.759
+            ],
+            "residual_px": 0.0,
+            "ncc": 0.9988,
+            "uniqueness": 0.0156,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "rear flap": {
+          "from_xy": [
+            540.0,
+            1650.333
+          ],
+          "to_xy": [
+            540.0,
+            1650.334
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              540.0,
+              1650.334
+            ],
+            "residual_px": 0.0,
+            "ncc": 0.9999,
+            "uniqueness": 0.001,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "strip -1": {
+          "from_xy": [
+            95.87,
+            -2687.737
+          ],
+          "to_xy": [
+            95.87,
+            -1504.32
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            1183.417
+          ],
+          "image_match": {
+            "status": "offscreen_or_border"
+          }
+        },
+        "strip 1": {
+          "from_xy": [
+            984.139,
+            -2687.737
+          ],
+          "to_xy": [
+            984.139,
+            -1504.32
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            1183.417
+          ],
+          "image_match": {
+            "status": "offscreen_or_border"
+          }
+        },
+        "wheel fl": {
+          "from_xy": [
+            312.089,
+            463.141
+          ],
+          "to_xy": [
+            312.089,
+            430.645
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -32.496
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 1.116
+          }
+        },
+        "wheel fr": {
+          "from_xy": [
+            767.911,
+            463.905
+          ],
+          "to_xy": [
+            767.911,
+            430.877
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -33.028
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              776.911,
+              441.877
+            ],
+            "residual_px": 14.213,
+            "ncc": 0.925,
+            "uniqueness": 0.001,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "wheel rl": {
+          "from_xy": [
+            324.507,
+            1456.5
+          ],
+          "to_xy": [
+            324.507,
+            1424.078
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -32.422
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 2.525
+          }
+        },
+        "wheel rr": {
+          "from_xy": [
+            755.493,
+            1456.932
+          ],
+          "to_xy": [
+            755.493,
+            1424.211
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -32.721
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 1.948
+          }
+        }
+      }
+    },
+    {
+      "frames": [
+        383,
+        384
+      ],
+      "mae_display_rgb_8bit": 1.4172,
+      "p99_linear_y_abs_error": 0.05563,
+      "psnr_db": 32.504,
+      "landmarks": {
+        "nose": {
+          "from_xy": [
+            540.0,
+            187.759
+          ],
+          "to_xy": [
+            540.0,
+            187.759
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              540.0,
+              187.759
+            ],
+            "residual_px": 0.0,
+            "ncc": 0.9967,
+            "uniqueness": 0.0139,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "rear flap": {
+          "from_xy": [
+            540.0,
+            1650.334
+          ],
+          "to_xy": [
+            540.0,
+            1650.334
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              540.0,
+              1650.334
+            ],
+            "residual_px": 0.0,
+            "ncc": 0.9993,
+            "uniqueness": 0.0006,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "strip -1": {
+          "from_xy": [
+            95.87,
+            -1504.32
+          ],
+          "to_xy": [
+            95.87,
+            -318.13
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            1186.19
+          ],
+          "image_match": {
+            "status": "offscreen_or_border"
+          }
+        },
+        "strip 1": {
+          "from_xy": [
+            984.139,
+            -1504.32
+          ],
+          "to_xy": [
+            984.139,
+            -318.13
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            1186.19
+          ],
+          "image_match": {
+            "status": "offscreen_or_border"
+          }
+        },
+        "wheel fl": {
+          "from_xy": [
+            312.089,
+            430.645
+          ],
+          "to_xy": [
+            312.089,
+            418.838
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -11.808
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 2.195
+          }
+        },
+        "wheel fr": {
+          "from_xy": [
+            767.911,
+            430.877
+          ],
+          "to_xy": [
+            767.911,
+            418.838
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -12.039
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              767.911,
+              429.838
+            ],
+            "residual_px": 11.0,
+            "ncc": 0.9305,
+            "uniqueness": 0.0017,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "wheel rl": {
+          "from_xy": [
+            324.507,
+            1424.078
+          ],
+          "to_xy": [
+            324.507,
+            1412.296
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -11.781
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 1.304
+          }
+        },
+        "wheel rr": {
+          "from_xy": [
+            755.493,
+            1424.211
+          ],
+          "to_xy": [
+            755.493,
+            1412.296
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -11.915
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 0.503
+          }
+        }
+      }
+    },
+    {
+      "frames": [
+        384,
+        0
+      ],
+      "mae_display_rgb_8bit": 0.0485,
+      "p99_linear_y_abs_error": 0.00227,
+      "psnr_db": 61.028,
+      "landmarks": {
+        "nose": {
+          "from_xy": [
+            540.0,
+            187.759
+          ],
+          "to_xy": [
+            540.0,
+            187.759
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              540.0,
+              187.759
+            ],
+            "residual_px": 0.0,
+            "ncc": 0.9998,
+            "uniqueness": 0.0173,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "rear flap": {
+          "from_xy": [
+            540.0,
+            1650.334
+          ],
+          "to_xy": [
+            540.0,
+            1650.334
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              540.0,
+              1650.334
+            ],
+            "residual_px": 0.0,
+            "ncc": 1.0,
+            "uniqueness": 0.0014,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "strip -1": {
+          "from_xy": [
+            95.87,
+            -318.13
+          ],
+          "to_xy": [
+            95.865,
+            -318.131
+          ],
+          "projected_step_xy_px": [
+            -0.005,
+            -0.002
+          ],
+          "image_match": {
+            "status": "offscreen_or_border"
+          }
+        },
+        "strip 1": {
+          "from_xy": [
+            984.139,
+            -318.13
+          ],
+          "to_xy": [
+            984.135,
+            -318.131
+          ],
+          "projected_step_xy_px": [
+            -0.005,
+            -0.002
+          ],
+          "image_match": {
+            "status": "offscreen_or_border"
+          }
+        },
+        "wheel fl": {
+          "from_xy": [
+            312.089,
+            418.838
+          ],
+          "to_xy": [
+            312.089,
+            418.838
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              312.089,
+              418.838
+            ],
+            "residual_px": 0.0,
+            "ncc": 0.9982,
+            "uniqueness": 0.0064,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "wheel fr": {
+          "from_xy": [
+            767.911,
+            418.838
+          ],
+          "to_xy": [
+            767.911,
+            418.838
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              767.911,
+              418.838
+            ],
+            "residual_px": 0.0,
+            "ncc": 0.993,
+            "uniqueness": 0.0105,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "wheel rl": {
+          "from_xy": [
+            324.507,
+            1412.296
+          ],
+          "to_xy": [
+            324.507,
+            1412.296
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              323.507,
+              1412.296
+            ],
+            "residual_px": 1.0,
+            "ncc": 0.9969,
+            "uniqueness": 0.0017,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "wheel rr": {
+          "from_xy": [
+            755.493,
+            1412.296
+          ],
+          "to_xy": [
+            755.493,
+            1412.296
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 1.971
+          }
+        }
+      }
+    },
+    {
+      "frames": [
+        382,
+        0
+      ],
+      "mae_display_rgb_8bit": 1.4396,
+      "p99_linear_y_abs_error": 0.06531,
+      "psnr_db": 31.624,
+      "landmarks": {
+        "nose": {
+          "from_xy": [
+            540.0,
+            187.759
+          ],
+          "to_xy": [
+            540.0,
+            187.759
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              540.0,
+              187.759
+            ],
+            "residual_px": 0.0,
+            "ncc": 0.9972,
+            "uniqueness": 0.0151,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "rear flap": {
+          "from_xy": [
+            540.0,
+            1650.333
+          ],
+          "to_xy": [
+            540.0,
+            1650.334
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.001
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              540.0,
+              1650.334
+            ],
+            "residual_px": 0.0,
+            "ncc": 0.9993,
+            "uniqueness": 0.0006,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "strip -1": {
+          "from_xy": [
+            95.87,
+            -2687.737
+          ],
+          "to_xy": [
+            95.865,
+            -318.131
+          ],
+          "projected_step_xy_px": [
+            -0.005,
+            2369.606
+          ],
+          "image_match": {
+            "status": "offscreen_or_border"
+          }
+        },
+        "strip 1": {
+          "from_xy": [
+            984.139,
+            -2687.737
+          ],
+          "to_xy": [
+            984.135,
+            -318.131
+          ],
+          "projected_step_xy_px": [
+            -0.005,
+            2369.605
+          ],
+          "image_match": {
+            "status": "offscreen_or_border"
+          }
+        },
+        "wheel fl": {
+          "from_xy": [
+            312.089,
+            463.141
+          ],
+          "to_xy": [
+            312.089,
+            418.838
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -44.304
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 1.116
+          }
+        },
+        "wheel fr": {
+          "from_xy": [
+            767.911,
+            463.905
+          ],
+          "to_xy": [
+            767.911,
+            418.838
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -45.067
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              761.911,
+              429.838
+            ],
+            "residual_px": 12.53,
+            "ncc": 0.651,
+            "uniqueness": 0.0006,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "wheel rl": {
+          "from_xy": [
+            324.507,
+            1456.5
+          ],
+          "to_xy": [
+            324.507,
+            1412.296
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -44.203
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 2.525
+          }
+        },
+        "wheel rr": {
+          "from_xy": [
+            755.493,
+            1456.932
+          ],
+          "to_xy": [
+            755.493,
+            1412.296
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -44.636
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 1.948
+          }
+        }
+      }
+    },
+    {
+      "frames": [
+        383,
+        0
+      ],
+      "mae_display_rgb_8bit": 1.4171,
+      "p99_linear_y_abs_error": 0.05569,
+      "psnr_db": 32.504,
+      "landmarks": {
+        "nose": {
+          "from_xy": [
+            540.0,
+            187.759
+          ],
+          "to_xy": [
+            540.0,
+            187.759
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              540.0,
+              187.759
+            ],
+            "residual_px": 0.0,
+            "ncc": 0.9967,
+            "uniqueness": 0.014,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "rear flap": {
+          "from_xy": [
+            540.0,
+            1650.334
+          ],
+          "to_xy": [
+            540.0,
+            1650.334
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            0.0
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              540.0,
+              1650.334
+            ],
+            "residual_px": 0.0,
+            "ncc": 0.9993,
+            "uniqueness": 0.0006,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "strip -1": {
+          "from_xy": [
+            95.87,
+            -1504.32
+          ],
+          "to_xy": [
+            95.865,
+            -318.131
+          ],
+          "projected_step_xy_px": [
+            -0.005,
+            1186.189
+          ],
+          "image_match": {
+            "status": "offscreen_or_border"
+          }
+        },
+        "strip 1": {
+          "from_xy": [
+            984.139,
+            -1504.32
+          ],
+          "to_xy": [
+            984.135,
+            -318.131
+          ],
+          "projected_step_xy_px": [
+            -0.005,
+            1186.188
+          ],
+          "image_match": {
+            "status": "offscreen_or_border"
+          }
+        },
+        "wheel fl": {
+          "from_xy": [
+            312.089,
+            430.645
+          ],
+          "to_xy": [
+            312.089,
+            418.838
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -11.808
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 2.195
+          }
+        },
+        "wheel fr": {
+          "from_xy": [
+            767.911,
+            430.877
+          ],
+          "to_xy": [
+            767.911,
+            418.838
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -12.039
+          ],
+          "image_match": {
+            "status": "ambiguous_or_blurred",
+            "best_image_xy": [
+              768.911,
+              429.838
+            ],
+            "residual_px": 11.045,
+            "ncc": 0.9295,
+            "uniqueness": 0.0026,
+            "template_rotation_deg": 0.0
+          }
+        },
+        "wheel rl": {
+          "from_xy": [
+            324.507,
+            1424.078
+          ],
+          "to_xy": [
+            324.507,
+            1412.296
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -11.781
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 1.304
+          }
+        },
+        "wheel rr": {
+          "from_xy": [
+            755.493,
+            1424.211
+          ],
+          "to_xy": [
+            755.493,
+            1412.296
+          ],
+          "projected_step_xy_px": [
+            0.0,
+            -11.915
+          ],
+          "image_match": {
+            "status": "insufficient_local_texture",
+            "patch_sd_8bit": 0.503
+          }
+        }
+      }
+    }
+  ],
+  "virtual_to_zero_max_projection_error_px": 0.0054,
+  "virtual_to_zero_matched_visual_landmarks": 0,
+  "virtual_to_zero_observed_image_features": {
+    "count": 302,
+    "max_px": 0.03821112588047981,
+    "median_px": 0.0008301679044961929,
+    "forward_backward_tolerance_px": 0.5
+  },
+  "virtual_to_zero_median_matched_residual_px": null,
+  "method": "Direct comparison of the separate virtual endpoint render with raw frame 0. Frame 383 is one normal moving sample earlier. Consecutive spoke checks use the actual projected point and optional projected radial-angle compensation, never a constant screen-velocity assumption. Each textured patch is searched within 11 px of its expected destination. Ambiguous or blurred patches retain their projection-only coordinates.",
+  "acceptance": "Endpoint projection error \u22641 px, mean RGB error \u22644/255, p99 linear-luminance error \u22640.12. At least 12 forward/backward-consistent imaged car features must each close within 2 px. Distinct template matches, where available, require median error \u22641.5 px."
+}

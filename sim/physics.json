@@ -1,0 +1,482 @@
+{
+  "format": "Per-frame table index 0 through 383. Virtual endpoint separately below.",
+  "fps": 30,
+  "frames": 384,
+  "k": 1.4215519693625625,
+  "sector_time_s": 18.195865207840853,
+  "sector_length_m": 1149.9999999999834,
+  "solver": {
+    "method": "Spatial midpoint energy integration; bounded nonlinear least squares for the ten shooting/geometry constraints. Fixed uniform cells per arc-coordinate unit. Film-time interpolation from integrated dt.",
+    "resolutions": [
+      {
+        "cells": 384,
+        "evaluations": 10,
+        "max_scaled_residual": 1.6200374375330283e-14
+      },
+      {
+        "cells": 1536,
+        "evaluations": 4,
+        "max_scaled_residual": 5.684341886080801e-13
+      },
+      {
+        "cells": 4608,
+        "evaluations": 4,
+        "max_scaled_residual": 3.319655661471188e-13
+      }
+    ],
+    "arc_knots": [
+      0,
+      24,
+      48,
+      150,
+      252,
+      384
+    ],
+    "lengths_m": [
+      99.64758172443034,
+      98.24718814733953,
+      225.97429932805562,
+      244.62571281467024,
+      481.505217985519
+    ],
+    "max_v_step_mps": 0.08110167556394288,
+    "apex_target_mps": 35.0,
+    "peak_curvature_1pm": 0.015939965329681414,
+    "brake_pressure_fraction": 0.547269266282312,
+    "deployment_request_scale_kw": 76.11518117240583
+  },
+  "physical_assumptions": {
+    "mass_kg": 800.0,
+    "gravity_mps2": 9.80665,
+    "air_density_kgpm3": 1.2,
+    "road": "flat, dry, still air",
+    "wheelbase_m": 3.4,
+    "front_track_m": 1.56,
+    "rear_track_m": 1.475,
+    "cg_height_m": 0.33,
+    "static_rear_load_fraction": 0.55,
+    "aero_rear_fraction": 0.56,
+    "reference_point": "rear axle station bicycle model, used as point-mass speed and lateral force proxy",
+    "cda_straight_corner_m2": [
+      0.82,
+      1.31
+    ],
+    "cla_straight_corner_m2": [
+      3.0,
+      4.75
+    ],
+    "aero": "F=q*A, q=0.5*rho*v^2. Wing blend 43% front and 57% rear. Positive ClA reports downforce area.",
+    "tyre": "mu=1.83*(Fz/(m*g))^(-0.085), Fz=m*g+downforce. Isotropic friction circle. Lateral load split follows instantaneous normal load. Longitudinal load transfer limits the driven rear axle; no front drive.",
+    "rolling_resistance_coefficient": 0.012,
+    "gears": 8,
+    "rpm_at_shift": 12100,
+    "overall_gear_ratios": [
+      15.066585302247141,
+      11.756502167662541,
+      9.520602982401567,
+      7.958247621186951,
+      6.836380115116544,
+      5.991730834484384,
+      5.242764480173836,
+      4.359152489133302
+    ],
+    "gear_definition": "Gear ratio = engine/rim speed at nominal average rear rolling radius. Mechanical shifts are instantaneous. Rear differential is ideal; shaft rpm uses rear axle centre speed.",
+    "ice_plateau_kw": 400.0,
+    "ice_map": "Plateau above 9000 rpm; power proportional to rpm below that. Simultaneous ICE and K requests scale together at rear grip limit.",
+    "gear_efficiency": 0.96,
+    "k_motor_generator_efficiency": 0.95,
+    "pack_each_way_efficiency": 1.0,
+    "electrical": "Positive ERS-K DC power propels, negative recharges. No Overtake or special circuit sector. The front axle only has friction brakes. The ideal DC reservoir omits pack-internal losses and auxiliary loads; motor/inverter and gearbox losses are included separately. Absolute MJ is an assumed usable-window offset.",
+    "steady_superclip_bus_kw": 330.0,
+    "es_initial_mj": 1.8,
+    "ordinary_ers_kw": "max(0,min(350,1800-5*v_kph,6900-20*v_kph))",
+    "fia_source": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf#page=64",
+    "fia_articles": "Issue 21, C5.2.7 through C5.2.11",
+    "rotor": "Front pair only, 2350 J/K effective lumped heat capacity, 90% front friction work enters rotors, ambient 30 C, cooling (53+0.48*v_mps) W/K. Periodic steady-cycle temperature. Remaining brake work/losses go to pads, rear brakes or surroundings.",
+    "suspension": "Axle heave spring rates front 550 kN/m, rear 620 kN/m; roll compliance 0.34 degrees/g; first-order 0.12 s settling in simulation time. Positive suspension travel = compression, heave up, pitch nose up, roll outside/right down.",
+    "steering": "Left turn. Bicycle steer atan(L*kappa) and exact inner/outer Ackermann. Steering wheel 14:1.",
+    "actuation": "Seven film frames per hinge transition, one film-frame delay rear. Corner commanded at f48, Straight at f252. Fixed mounting incidences front 4/22 degrees, rear 7/31. Absolute surface incidence; animate relative to neutral as appropriate.",
+    "aero_transition_sim_s": 0.3316954595179312,
+    "spokes": 10,
+    "rolling_radii_m": {
+      "fl": 0.34017270465219623,
+      "fr": 0.340356289149079,
+      "rl": 0.34014792282248973,
+      "rr": 0.3402540529789924
+    },
+    "rolling": "Each wheel rolls its own integrated Ackermann path; effective loaded rolling radii chosen within 6 mm of front 340/rear 342 mm and within 0.6 mm per axle to close integer turns. No spin modulo during transform interpolation.",
+    "lift": "Cinematic 62 mm scalar along each shell-part axis, applied f60..119. Independent of physical suspension.",
+    "scanner": "Car-space plane Y=+3 to -3 m, nose to tail, with cubic smoothstep gating. Alpha rises f60..64, then fades f99..119 so the rear body reappears as the cut plane crosses the axle. Inactive plane resets while fully transparent.",
+    "heading": "0 initially along scene +Y, positive is left (toward -X). Heading is accumulated, reaching pi at f384. Second sector is translated and rotated by pi, creating a closed two-sector 2300 m fictional oval. The film set and strip normals require half-turn symmetry; a raw world-space car does not return to the same position in one sector.",
+    "seam": "Physical scalars match 0 and virtual 384. Frame 383 precedes virtual 384 by one physical timestep. Signed 383-minus-0 differences are documented modulo one strip spacing and 36 degrees per spoke."
+  },
+  "virtual_frame_384": {
+    "frame": 384,
+    "time_s": 12.8,
+    "sim_time_s": 18.1958652078408,
+    "s_m": 1149.9999999999789,
+    "speed_mps": 85.77220147596894,
+    "speed_kph": 308.7799253134882,
+    "ax_g": 0.4241268001598103,
+    "ay_g": 0.0,
+    "curvature_1pm": 0.0,
+    "heading_rad": 3.141592653589792,
+    "track_x_m": -155.27126393332162,
+    "track_y_m": -265.5117878933654,
+    "strip_phase_m": 0.0,
+    "shot_index": 0,
+    "shot_progress": 0.0,
+    "gear": 8,
+    "rpm": 10495.048023295525,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "ers_kw": 256.1003734325591,
+    "ers_limit_kw": 256.1003734325591,
+    "es_mj": 1.8000000000000098,
+    "ice_kw": 400.0,
+    "mode": "Straight",
+    "front_flap_deg": 4.0,
+    "rear_flap_deg": 7.0,
+    "steer_center_deg": 0.0,
+    "steer_fl_deg": 0.0,
+    "steer_fr_deg": 0.0,
+    "steer_wheel_deg": 0.0,
+    "pitch_deg": 0.04180470509309913,
+    "roll_deg": 5.1321185658810544e-26,
+    "heave_m": -0.011110508762459295,
+    "brake_temp_c": 498.73448547096194,
+    "shell_lift_m": 0.0,
+    "laser_y_m": 3.0,
+    "laser_alpha": 0.0,
+    "drag_n": 3619.58030864883,
+    "downforce_n": 13242.366982861575,
+    "cda_m2": 0.82,
+    "cla_m2": 3.0,
+    "tyre_mu": 1.682482422151806,
+    "tyre_util": 0.20293437078962995,
+    "friction_brake_kw": 0.0,
+    "mguk_torque_nm": 221.37102139341854,
+    "ers_interval_kw": 254.33685935948688,
+    "es_soc_pct": 45.00000000000025,
+    "wheel_fl_rad": 3374.0705099554248,
+    "susp_fl_m": 0.009870137972961837,
+    "wheel_fr_rad": 3386.636880569784,
+    "susp_fr_m": 0.009870137972961837,
+    "wheel_rl_rad": 3374.0705099554248,
+    "susp_rl_m": 0.012350879551956753,
+    "wheel_rr_rad": 3386.636880569784,
+    "susp_rr_m": 0.012350879551956753
+  },
+  "f384_minus_f0": {
+    "speed_mps": -2.8421709430404007e-13,
+    "rpm": -3.456079866737127e-11,
+    "es_mj": 9.769962616701378e-15,
+    "ax_g": 1.3322676295501878e-14,
+    "ay_g": 0.0,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "ers_kw": 5.229594535194337e-12,
+    "pitch_deg": 3.469446951953614e-17,
+    "roll_deg": 2.3131065594794036e-38,
+    "heave_m": 5.898059818321144e-17,
+    "brake_temp_c": 1.4210854715202004e-12,
+    "front_flap_deg": 0.0,
+    "rear_flap_deg": 0.0,
+    "steer_center_deg": 0.0,
+    "shell_lift_m": 0.0,
+    "laser_alpha": 0.0,
+    "laser_y_m": 0.0,
+    "wheel_fl_spoke_deg": -7.470486835821509e-10,
+    "wheel_fr_spoke_deg": -7.494913495775148e-10,
+    "wheel_rl_spoke_deg": -7.470486835821509e-10,
+    "wheel_rr_spoke_deg": -7.494913495775148e-10,
+    "strip_phase_m": -4.618527782440651e-12,
+    "heading_mod_half_turn_deg": -7.63333123551244e-14
+  },
+  "f383_minus_f0": {
+    "speed_mps": -0.1991570927672086,
+    "rpm": -24.368772362187883,
+    "es_mj": 0.0122147463688973,
+    "ax_g": 0.0080258545164415,
+    "ay_g": 0.0,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "ers_kw": 2.6912425536259548,
+    "pitch_deg": -1.838397026547589e-05,
+    "roll_deg": 2.4857353546000184e-26,
+    "heave_m": 5.2785475603556176e-05,
+    "brake_temp_c": 0.8904484781233464,
+    "front_flap_deg": 0.0,
+    "rear_flap_deg": 0.0,
+    "steer_center_deg": 0.0,
+    "shell_lift_m": 0.0,
+    "laser_alpha": 0.0,
+    "laser_y_m": 0.0,
+    "wheel_fl_spoke_deg": 0.233648006130184,
+    "wheel_fr_spoke_deg": 0.6024641723442695,
+    "wheel_rl_spoke_deg": 0.18383149937863325,
+    "wheel_rr_spoke_deg": 0.39712364488043655,
+    "strip_phase_m": -4.059612266115053,
+    "heading_mod_half_turn_deg": -7.63333123551244e-14
+  },
+  "ranges": {
+    "frame": [
+      0.0,
+      383.0
+    ],
+    "time_s": [
+      0.0,
+      12.766666666666667
+    ],
+    "sim_time_s": [
+      0.0,
+      18.14848014219538
+    ],
+    "s_m": [
+      0.0,
+      1145.9403877338684
+    ],
+    "speed_mps": [
+      34.9999999999999,
+      88.62545305632861
+    ],
+    "speed_kph": [
+      125.99999999999964,
+      319.051631002783
+    ],
+    "ax_g": [
+      -3.3718656670059812,
+      1.0248729211498993
+    ],
+    "ay_g": [
+      0.0,
+      2.573793958264759
+    ],
+    "curvature_1pm": [
+      0.0,
+      0.015939965329681414
+    ],
+    "heading_rad": [
+      0.0,
+      3.141592653589792
+    ],
+    "track_x_m": [
+      -155.27126393332162,
+      0.0
+    ],
+    "track_y_m": [
+      -261.4521756272549,
+      402.49286953766637
+    ],
+    "strip_phase_m": [
+      0.0,
+      10.523668407756077
+    ],
+    "shot_index": [
+      0.0,
+      8.0
+    ],
+    "shot_progress": [
+      0.0,
+      0.9861111111111112
+    ],
+    "gear": [
+      2.0,
+      8.0
+    ],
+    "rpm": [
+      9815.815598472278,
+      12097.96185588187
+    ],
+    "throttle": [
+      0.0,
+      1.0
+    ],
+    "brake": [
+      0.0,
+      0.547269266282312
+    ],
+    "ers_kw": [
+      -350.0,
+      258.7916159861798
+    ],
+    "ers_limit_kw": [
+      204.7418449860852,
+      350.0
+    ],
+    "es_mj": [
+      1.6193250905131635,
+      2.5787130889247054
+    ],
+    "ice_kw": [
+      0.0,
+      400.0
+    ],
+    "front_flap_deg": [
+      4.0,
+      22.0
+    ],
+    "rear_flap_deg": [
+      7.0,
+      31.0
+    ],
+    "steer_center_deg": [
+      0.0,
+      3.10216047243242
+    ],
+    "steer_fl_deg": [
+      0.0,
+      3.1411380269142066
+    ],
+    "steer_fr_deg": [
+      0.0,
+      3.0641374751214805
+    ],
+    "steer_wheel_deg": [
+      0.0,
+      43.43024661405388
+    ],
+    "pitch_deg": [
+      -0.11245768413311051,
+      0.05616049512754079
+    ],
+    "roll_deg": [
+      2.465105386173735e-37,
+      0.8741271868395015
+    ],
+    "heave_m": [
+      -0.013296195008904565,
+      -0.0029772302226330665
+    ],
+    "brake_temp_c": [
+      457.6557569034045,
+      771.1947063866996
+    ],
+    "shell_lift_m": [
+      0.0,
+      0.062
+    ],
+    "laser_y_m": [
+      -3.0,
+      3.0
+    ],
+    "laser_alpha": [
+      0.0,
+      1.0
+    ],
+    "drag_n": [
+      962.8499999999946,
+      4416.4912577970745
+    ],
+    "downforce_n": [
+      3491.24999999998,
+      16026.983979452634
+    ],
+    "cda_m2": [
+      0.82,
+      1.31
+    ],
+    "cla_m2": [
+      3.0,
+      4.75
+    ],
+    "tyre_mu": [
+      1.664837989981051,
+      1.773626029322913
+    ],
+    "tyre_util": [
+      0.015552720501329286,
+      0.9232324500573825
+    ],
+    "friction_brake_kw": [
+      0.0,
+      1293.387676213231
+    ],
+    "mguk_torque_nm": [
+      0.0,
+      347.20856837026014
+    ],
+    "ers_interval_kw": [
+      -350.00000000001864,
+      258.79161598617674
+    ],
+    "es_soc_pct": [
+      40.483127262829086,
+      64.46782722311764
+    ],
+    "wheel_fl_rad": [
+      0.0,
+      3362.1365357987943
+    ],
+    "susp_fl_m": [
+      -0.008525502439993804,
+      0.01657833964959317
+    ],
+    "wheel_fr_rad": [
+      0.0,
+      3374.7093434695885
+    ],
+    "susp_fr_m": [
+      0.006110468309154679,
+      0.01657833964959317
+    ],
+    "wheel_rl_rad": [
+      0.0,
+      3362.1356663367296
+    ],
+    "susp_rl_m": [
+      -0.005789511603179371,
+      0.012909832265405163
+    ],
+    "wheel_rr_rad": [
+      0.0,
+      3374.7057596012964
+    ],
+    "susp_rr_m": [
+      0.005959620283772853,
+      0.01865486298558136
+    ]
+  },
+  "checks": {
+    "apex_frame": 150,
+    "max_steering_frame": 150,
+    "first_brake_frame": 48,
+    "superclip_frames": [
+      24,
+      47
+    ],
+    "sector_recharge_dc_mj": 0.9593879984115383,
+    "sector_deploy_dc_mj": 0.9593879984115509,
+    "frame_rectangular_recharge_mj": 0.9524633748936215,
+    "frame_rectangular_deploy_mj": 0.9593951214793587,
+    "es_window_mj": 0.9593879984115417,
+    "es_net_mj": -3.94248435980904e-15,
+    "max_combined_tyre_utilization": 0.9232330207108621,
+    "peak_crank_referred_mguk_torque_nm": 349.619758191932,
+    "active_speed_taper_frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "heading_rad": 3.141592653589792,
+    "strip_repeats": 109,
+    "strip_spacing_m": 10.550458715596179,
+    "strip_spacing_to_max_frame_travel": 2.5122993586102327,
+    "max_speed_continuous_mps": 88.62545305632861,
+    "speed_seam_mps": -5.684341886080802e-14,
+    "actuator_physical_seconds": 0.3316954595179312,
+    "sector_end_xy_m": [
+      -155.27126393332162,
+      -265.51178789336996
+    ]
+  }
+}

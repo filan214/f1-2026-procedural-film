@@ -1,0 +1,11 @@
+{
+  "external_libraries": [],
+  "external_images": [],
+  "image_texture_nodes": [],
+  "text_objects": [],
+  "geometry_types": {
+    "MESH": 397
+  },
+  "objects_with_missing_part_metadata": [],
+  "passed": true
+}

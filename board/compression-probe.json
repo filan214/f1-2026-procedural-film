@@ -1,0 +1,2285 @@
+{
+  "failures": [],
+  "frames": [
+    {
+      "frame": 24,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1527,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9949,
+          "reference_contrast_8bit": 210.0,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 28.234
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 658,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9944,
+          "reference_contrast_8bit": 191.0,
+          "stress_contrast_8bit": 207.32,
+          "psnr_db": 29.536
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 850,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 205.0,
+          "stress_contrast_8bit": 223.02,
+          "psnr_db": 30.388
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 744,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9962,
+          "reference_contrast_8bit": 198.62,
+          "stress_contrast_8bit": 220.1,
+          "psnr_db": 29.437
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9953,
+          "reference_contrast_8bit": 211.0,
+          "stress_contrast_8bit": 231.42,
+          "psnr_db": 27.535
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 331,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9953,
+          "reference_contrast_8bit": 214.0,
+          "stress_contrast_8bit": 228.0,
+          "psnr_db": 29.428
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 386,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9948,
+          "reference_contrast_8bit": 224.0,
+          "stress_contrast_8bit": 245.0,
+          "psnr_db": 27.528
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 23,
+          "contrast_retained": 1.0942,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 26,
+          "contrast_retained": 1.1242,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 25,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1522,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9949,
+          "reference_contrast_8bit": 210.0,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 28.174
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 671,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9935,
+          "reference_contrast_8bit": 190.0,
+          "stress_contrast_8bit": 208.0,
+          "psnr_db": 28.89
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 928,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9948,
+          "reference_contrast_8bit": 203.0,
+          "stress_contrast_8bit": 221.5,
+          "psnr_db": 29.198
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 746,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9962,
+          "reference_contrast_8bit": 198.0,
+          "stress_contrast_8bit": 220.0,
+          "psnr_db": 29.198
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9952,
+          "reference_contrast_8bit": 210.42,
+          "stress_contrast_8bit": 231.42,
+          "psnr_db": 27.439
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 328,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9947,
+          "reference_contrast_8bit": 213.74,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 29.141
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 385,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9941,
+          "reference_contrast_8bit": 224.0,
+          "stress_contrast_8bit": 245.0,
+          "psnr_db": 27.134
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 43,
+          "contrast_retained": 1.0923,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 111,
+          "contrast_retained": 1.0007,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 26,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1518,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9949,
+          "reference_contrast_8bit": 210.0,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 28.221
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 672,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9942,
+          "reference_contrast_8bit": 190.0,
+          "stress_contrast_8bit": 207.0,
+          "psnr_db": 29.256
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 931,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9955,
+          "reference_contrast_8bit": 203.0,
+          "stress_contrast_8bit": 222.5,
+          "psnr_db": 29.58
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 744,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9962,
+          "reference_contrast_8bit": 198.0,
+          "stress_contrast_8bit": 220.0,
+          "psnr_db": 29.203
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9952,
+          "reference_contrast_8bit": 211.0,
+          "stress_contrast_8bit": 231.42,
+          "psnr_db": 27.465
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 327,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9948,
+          "reference_contrast_8bit": 213.74,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 29.143
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 392,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9942,
+          "reference_contrast_8bit": 225.0,
+          "stress_contrast_8bit": 245.0,
+          "psnr_db": 27.116
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 63,
+          "contrast_retained": 1.0899,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 170,
+          "contrast_retained": 1.0294,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 27,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1524,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9948,
+          "reference_contrast_8bit": 210.0,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 28.13
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 669,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9937,
+          "reference_contrast_8bit": 190.0,
+          "stress_contrast_8bit": 208.32,
+          "psnr_db": 28.895
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 931,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9956,
+          "reference_contrast_8bit": 203.0,
+          "stress_contrast_8bit": 224.0,
+          "psnr_db": 29.617
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 740,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9962,
+          "reference_contrast_8bit": 198.62,
+          "stress_contrast_8bit": 220.0,
+          "psnr_db": 29.365
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 469,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9952,
+          "reference_contrast_8bit": 211.42,
+          "stress_contrast_8bit": 232.0,
+          "psnr_db": 27.663
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 328,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9947,
+          "reference_contrast_8bit": 213.74,
+          "stress_contrast_8bit": 229.74,
+          "psnr_db": 29.009
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 396,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9941,
+          "reference_contrast_8bit": 224.0,
+          "stress_contrast_8bit": 245.22,
+          "psnr_db": 26.928
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 83,
+          "contrast_retained": 1.087,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 219,
+          "contrast_retained": 1.033,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 28,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1510,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9946,
+          "reference_contrast_8bit": 209.0,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 28.113
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 679,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9938,
+          "reference_contrast_8bit": 191.0,
+          "stress_contrast_8bit": 208.6,
+          "psnr_db": 29.183
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 931,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9955,
+          "reference_contrast_8bit": 202.0,
+          "stress_contrast_8bit": 223.5,
+          "psnr_db": 29.431
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 746,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9962,
+          "reference_contrast_8bit": 197.0,
+          "stress_contrast_8bit": 220.0,
+          "psnr_db": 29.13
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9952,
+          "reference_contrast_8bit": 210.0,
+          "stress_contrast_8bit": 231.42,
+          "psnr_db": 27.425
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 322,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9945,
+          "reference_contrast_8bit": 213.0,
+          "stress_contrast_8bit": 230.0,
+          "psnr_db": 29.023
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 394,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9937,
+          "reference_contrast_8bit": 223.22,
+          "stress_contrast_8bit": 244.1,
+          "psnr_db": 27.095
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 103,
+          "contrast_retained": 1.0785,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 271,
+          "contrast_retained": 1.0317,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 29,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1503,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9947,
+          "reference_contrast_8bit": 211.0,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 28.164
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 669,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.994,
+          "reference_contrast_8bit": 193.0,
+          "stress_contrast_8bit": 210.0,
+          "psnr_db": 29.359
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 923,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9953,
+          "reference_contrast_8bit": 204.0,
+          "stress_contrast_8bit": 223.0,
+          "psnr_db": 29.584
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 745,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 198.62,
+          "stress_contrast_8bit": 220.0,
+          "psnr_db": 29.314
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 468,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9952,
+          "reference_contrast_8bit": 212.0,
+          "stress_contrast_8bit": 231.42,
+          "psnr_db": 27.545
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 330,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9947,
+          "reference_contrast_8bit": 214.0,
+          "stress_contrast_8bit": 229.74,
+          "psnr_db": 29.117
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 393,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9936,
+          "reference_contrast_8bit": 224.0,
+          "stress_contrast_8bit": 244.22,
+          "psnr_db": 26.983
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 123,
+          "contrast_retained": 1.0772,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 326,
+          "contrast_retained": 1.0365,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 30,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1502,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9945,
+          "reference_contrast_8bit": 210.0,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 28.062
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 670,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9939,
+          "reference_contrast_8bit": 193.0,
+          "stress_contrast_8bit": 207.0,
+          "psnr_db": 29.413
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 931,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9954,
+          "reference_contrast_8bit": 202.0,
+          "stress_contrast_8bit": 223.0,
+          "psnr_db": 29.582
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 742,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9962,
+          "reference_contrast_8bit": 198.0,
+          "stress_contrast_8bit": 220.0,
+          "psnr_db": 29.214
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 466,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9952,
+          "reference_contrast_8bit": 210.42,
+          "stress_contrast_8bit": 231.42,
+          "psnr_db": 27.442
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 332,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9944,
+          "reference_contrast_8bit": 213.0,
+          "stress_contrast_8bit": 230.0,
+          "psnr_db": 29.058
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 389,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9929,
+          "reference_contrast_8bit": 223.0,
+          "stress_contrast_8bit": 244.22,
+          "psnr_db": 26.68
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 141,
+          "contrast_retained": 1.0765,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 369,
+          "contrast_retained": 1.0357,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 31,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1502,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9946,
+          "reference_contrast_8bit": 209.0,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 28.076
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 650,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.994,
+          "reference_contrast_8bit": 192.0,
+          "stress_contrast_8bit": 207.32,
+          "psnr_db": 29.456
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 932,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9956,
+          "reference_contrast_8bit": 202.0,
+          "stress_contrast_8bit": 223.0,
+          "psnr_db": 29.561
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 742,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 197.0,
+          "stress_contrast_8bit": 220.0,
+          "psnr_db": 29.071
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9951,
+          "reference_contrast_8bit": 210.42,
+          "stress_contrast_8bit": 231.42,
+          "psnr_db": 27.416
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 335,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9944,
+          "reference_contrast_8bit": 213.0,
+          "stress_contrast_8bit": 230.0,
+          "psnr_db": 29.021
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 390,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9933,
+          "reference_contrast_8bit": 222.0,
+          "stress_contrast_8bit": 245.0,
+          "psnr_db": 26.597
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 161,
+          "contrast_retained": 1.0762,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 418,
+          "contrast_retained": 1.0363,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 32,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1497,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9943,
+          "reference_contrast_8bit": 209.0,
+          "stress_contrast_8bit": 229.82,
+          "psnr_db": 27.967
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 670,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9939,
+          "reference_contrast_8bit": 193.0,
+          "stress_contrast_8bit": 208.0,
+          "psnr_db": 29.253
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 928,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9953,
+          "reference_contrast_8bit": 203.0,
+          "stress_contrast_8bit": 223.0,
+          "psnr_db": 29.215
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 741,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9957,
+          "reference_contrast_8bit": 197.0,
+          "stress_contrast_8bit": 219.0,
+          "psnr_db": 28.836
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 453,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9945,
+          "reference_contrast_8bit": 210.42,
+          "stress_contrast_8bit": 231.0,
+          "psnr_db": 27.225
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 330,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9946,
+          "reference_contrast_8bit": 213.74,
+          "stress_contrast_8bit": 230.0,
+          "psnr_db": 29.134
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 391,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9922,
+          "reference_contrast_8bit": 221.0,
+          "stress_contrast_8bit": 241.0,
+          "psnr_db": 26.618
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 180,
+          "contrast_retained": 1.0768,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 471,
+          "contrast_retained": 1.037,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 33,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1486,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9943,
+          "reference_contrast_8bit": 208.0,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 27.897
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 674,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9938,
+          "reference_contrast_8bit": 193.32,
+          "stress_contrast_8bit": 208.0,
+          "psnr_db": 29.138
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 930,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9956,
+          "reference_contrast_8bit": 202.0,
+          "stress_contrast_8bit": 223.0,
+          "psnr_db": 29.56
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 744,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 198.0,
+          "stress_contrast_8bit": 220.0,
+          "psnr_db": 29.168
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9952,
+          "reference_contrast_8bit": 211.0,
+          "stress_contrast_8bit": 231.42,
+          "psnr_db": 27.468
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 329,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9944,
+          "reference_contrast_8bit": 213.74,
+          "stress_contrast_8bit": 230.0,
+          "psnr_db": 29.18
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 387,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9929,
+          "reference_contrast_8bit": 220.0,
+          "stress_contrast_8bit": 240.22,
+          "psnr_db": 26.562
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 200,
+          "contrast_retained": 1.0765,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 519,
+          "contrast_retained": 1.0379,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 34,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1499,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9943,
+          "reference_contrast_8bit": 209.0,
+          "stress_contrast_8bit": 228.0,
+          "psnr_db": 28.011
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 667,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9935,
+          "reference_contrast_8bit": 192.32,
+          "stress_contrast_8bit": 208.0,
+          "psnr_db": 29.272
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 935,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9954,
+          "reference_contrast_8bit": 203.5,
+          "stress_contrast_8bit": 222.0,
+          "psnr_db": 29.251
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 744,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 197.62,
+          "stress_contrast_8bit": 220.0,
+          "psnr_db": 28.948
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9952,
+          "reference_contrast_8bit": 210.42,
+          "stress_contrast_8bit": 231.42,
+          "psnr_db": 27.444
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 330,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9947,
+          "reference_contrast_8bit": 214.0,
+          "stress_contrast_8bit": 228.74,
+          "psnr_db": 29.306
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 379,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9915,
+          "reference_contrast_8bit": 219.22,
+          "stress_contrast_8bit": 242.0,
+          "psnr_db": 26.404
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 222,
+          "contrast_retained": 1.0808,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 568,
+          "contrast_retained": 1.0381,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 35,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1492,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9945,
+          "reference_contrast_8bit": 208.0,
+          "stress_contrast_8bit": 229.1,
+          "psnr_db": 27.975
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 668,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9937,
+          "reference_contrast_8bit": 192.0,
+          "stress_contrast_8bit": 208.32,
+          "psnr_db": 29.065
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 930,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9957,
+          "reference_contrast_8bit": 203.0,
+          "stress_contrast_8bit": 223.0,
+          "psnr_db": 29.515
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 744,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9962,
+          "reference_contrast_8bit": 197.62,
+          "stress_contrast_8bit": 220.0,
+          "psnr_db": 29.01
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9952,
+          "reference_contrast_8bit": 210.0,
+          "stress_contrast_8bit": 231.42,
+          "psnr_db": 27.407
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 330,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9942,
+          "reference_contrast_8bit": 213.74,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 29.184
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 380,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9925,
+          "reference_contrast_8bit": 218.0,
+          "stress_contrast_8bit": 243.22,
+          "psnr_db": 26.398
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 240,
+          "contrast_retained": 1.0765,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 617,
+          "contrast_retained": 1.0377,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 36,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1489,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9941,
+          "reference_contrast_8bit": 208.0,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 27.764
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 646,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9947,
+          "reference_contrast_8bit": 191.0,
+          "stress_contrast_8bit": 207.32,
+          "psnr_db": 29.947
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 932,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9954,
+          "reference_contrast_8bit": 199.0,
+          "stress_contrast_8bit": 222.0,
+          "psnr_db": 29.098
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 742,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 195.62,
+          "stress_contrast_8bit": 218.0,
+          "psnr_db": 28.689
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9951,
+          "reference_contrast_8bit": 208.42,
+          "stress_contrast_8bit": 232.0,
+          "psnr_db": 27.111
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 334,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9941,
+          "reference_contrast_8bit": 211.74,
+          "stress_contrast_8bit": 225.0,
+          "psnr_db": 29.041
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 406,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9918,
+          "reference_contrast_8bit": 193.22,
+          "stress_contrast_8bit": 218.0,
+          "psnr_db": 27.08
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 253,
+          "contrast_retained": 1.0944,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 657,
+          "contrast_retained": 1.0385,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 37,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1503,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9942,
+          "reference_contrast_8bit": 208.0,
+          "stress_contrast_8bit": 228.0,
+          "psnr_db": 27.845
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 648,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9942,
+          "reference_contrast_8bit": 193.0,
+          "stress_contrast_8bit": 208.0,
+          "psnr_db": 29.661
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 950,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9949,
+          "reference_contrast_8bit": 200.0,
+          "stress_contrast_8bit": 222.0,
+          "psnr_db": 28.836
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 741,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9956,
+          "reference_contrast_8bit": 196.0,
+          "stress_contrast_8bit": 218.0,
+          "psnr_db": 28.435
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 454,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9946,
+          "reference_contrast_8bit": 208.42,
+          "stress_contrast_8bit": 230.42,
+          "psnr_db": 27.005
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 335,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9928,
+          "reference_contrast_8bit": 212.0,
+          "stress_contrast_8bit": 225.74,
+          "psnr_db": 28.692
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 384,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.99,
+          "reference_contrast_8bit": 193.0,
+          "stress_contrast_8bit": 215.0,
+          "psnr_db": 26.636
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 272,
+          "contrast_retained": 1.0888,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 723,
+          "contrast_retained": 1.0379,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 38,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1507,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9943,
+          "reference_contrast_8bit": 208.0,
+          "stress_contrast_8bit": 227.0,
+          "psnr_db": 27.906
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 672,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9937,
+          "reference_contrast_8bit": 190.0,
+          "stress_contrast_8bit": 208.0,
+          "psnr_db": 28.989
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 931,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9955,
+          "reference_contrast_8bit": 200.0,
+          "stress_contrast_8bit": 222.0,
+          "psnr_db": 29.251
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 746,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 195.62,
+          "stress_contrast_8bit": 218.0,
+          "psnr_db": 28.734
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9951,
+          "reference_contrast_8bit": 208.42,
+          "stress_contrast_8bit": 232.0,
+          "psnr_db": 27.063
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 327,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9947,
+          "reference_contrast_8bit": 213.0,
+          "stress_contrast_8bit": 226.0,
+          "psnr_db": 29.297
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 396,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9908,
+          "reference_contrast_8bit": 194.0,
+          "stress_contrast_8bit": 215.22,
+          "psnr_db": 26.81
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 290,
+          "contrast_retained": 1.0834,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 762,
+          "contrast_retained": 1.0373,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 39,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1496,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9942,
+          "reference_contrast_8bit": 208.0,
+          "stress_contrast_8bit": 227.0,
+          "psnr_db": 27.917
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 669,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9934,
+          "reference_contrast_8bit": 192.0,
+          "stress_contrast_8bit": 208.0,
+          "psnr_db": 29.142
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 931,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9955,
+          "reference_contrast_8bit": 201.0,
+          "stress_contrast_8bit": 222.5,
+          "psnr_db": 29.256
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 746,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.996,
+          "reference_contrast_8bit": 196.62,
+          "stress_contrast_8bit": 218.0,
+          "psnr_db": 28.741
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9951,
+          "reference_contrast_8bit": 208.42,
+          "stress_contrast_8bit": 232.0,
+          "psnr_db": 27.118
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 321,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9933,
+          "reference_contrast_8bit": 213.0,
+          "stress_contrast_8bit": 225.74,
+          "psnr_db": 28.765
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 400,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9896,
+          "reference_contrast_8bit": 192.22,
+          "stress_contrast_8bit": 212.0,
+          "psnr_db": 26.797
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 311,
+          "contrast_retained": 1.0858,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 812,
+          "contrast_retained": 1.0363,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 40,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1501,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9945,
+          "reference_contrast_8bit": 208.0,
+          "stress_contrast_8bit": 227.0,
+          "psnr_db": 27.913
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 670,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9941,
+          "reference_contrast_8bit": 191.6,
+          "stress_contrast_8bit": 211.0,
+          "psnr_db": 29.27
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 932,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9955,
+          "reference_contrast_8bit": 200.0,
+          "stress_contrast_8bit": 223.0,
+          "psnr_db": 29.254
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 746,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 195.62,
+          "stress_contrast_8bit": 218.0,
+          "psnr_db": 28.679
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9951,
+          "reference_contrast_8bit": 207.42,
+          "stress_contrast_8bit": 232.0,
+          "psnr_db": 27.061
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 330,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9946,
+          "reference_contrast_8bit": 211.0,
+          "stress_contrast_8bit": 226.0,
+          "psnr_db": 29.534
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 401,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.992,
+          "reference_contrast_8bit": 193.0,
+          "stress_contrast_8bit": 214.32,
+          "psnr_db": 27.426
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 336,
+          "contrast_retained": 1.0826,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 865,
+          "contrast_retained": 1.0353,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 41,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1512,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9936,
+          "reference_contrast_8bit": 208.0,
+          "stress_contrast_8bit": 227.0,
+          "psnr_db": 27.624
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 663,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.994,
+          "reference_contrast_8bit": 193.32,
+          "stress_contrast_8bit": 209.0,
+          "psnr_db": 29.655
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 930,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.995,
+          "reference_contrast_8bit": 197.0,
+          "stress_contrast_8bit": 222.0,
+          "psnr_db": 28.571
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 742,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.996,
+          "reference_contrast_8bit": 194.0,
+          "stress_contrast_8bit": 218.0,
+          "psnr_db": 28.255
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9951,
+          "reference_contrast_8bit": 207.42,
+          "stress_contrast_8bit": 232.0,
+          "psnr_db": 27.07
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 343,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9932,
+          "reference_contrast_8bit": 211.0,
+          "stress_contrast_8bit": 225.0,
+          "psnr_db": 29.065
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 402,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9886,
+          "reference_contrast_8bit": 192.0,
+          "stress_contrast_8bit": 211.22,
+          "psnr_db": 26.858
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 348,
+          "contrast_retained": 1.0817,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 914,
+          "contrast_retained": 1.0366,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 42,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1506,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9942,
+          "reference_contrast_8bit": 208.0,
+          "stress_contrast_8bit": 226.0,
+          "psnr_db": 27.931
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 678,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9939,
+          "reference_contrast_8bit": 192.32,
+          "stress_contrast_8bit": 211.0,
+          "psnr_db": 29.271
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1307,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9946,
+          "reference_contrast_8bit": 197.0,
+          "stress_contrast_8bit": 215.0,
+          "psnr_db": 28.92
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 959,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9951,
+          "reference_contrast_8bit": 201.0,
+          "stress_contrast_8bit": 222.0,
+          "psnr_db": 29.137
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 751,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9956,
+          "reference_contrast_8bit": 197.62,
+          "stress_contrast_8bit": 218.0,
+          "psnr_db": 28.64
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 459,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9948,
+          "reference_contrast_8bit": 209.0,
+          "stress_contrast_8bit": 231.0,
+          "psnr_db": 27.11
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 348,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.994,
+          "reference_contrast_8bit": 209.7,
+          "stress_contrast_8bit": 222.44,
+          "psnr_db": 29.228
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 409,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9909,
+          "reference_contrast_8bit": 192.1,
+          "stress_contrast_8bit": 212.22,
+          "psnr_db": 27.589
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 369,
+          "contrast_retained": 1.0829,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 994,
+          "contrast_retained": 1.0372,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 43,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1499,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9942,
+          "reference_contrast_8bit": 207.0,
+          "stress_contrast_8bit": 226.0,
+          "psnr_db": 27.998
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 663,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9935,
+          "reference_contrast_8bit": 192.0,
+          "stress_contrast_8bit": 208.32,
+          "psnr_db": 29.209
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1313,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9949,
+          "reference_contrast_8bit": 196.0,
+          "stress_contrast_8bit": 215.0,
+          "psnr_db": 28.846
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 932,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9954,
+          "reference_contrast_8bit": 200.0,
+          "stress_contrast_8bit": 222.0,
+          "psnr_db": 29.263
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 744,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 195.62,
+          "stress_contrast_8bit": 218.0,
+          "psnr_db": 28.756
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9951,
+          "reference_contrast_8bit": 207.42,
+          "stress_contrast_8bit": 232.0,
+          "psnr_db": 27.042
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 337,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9937,
+          "reference_contrast_8bit": 203.0,
+          "stress_contrast_8bit": 224.44,
+          "psnr_db": 29.141
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 404,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9888,
+          "reference_contrast_8bit": 190.0,
+          "stress_contrast_8bit": 209.0,
+          "psnr_db": 27.087
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 390,
+          "contrast_retained": 1.0824,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 1017,
+          "contrast_retained": 1.0381,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 44,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1526,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9943,
+          "reference_contrast_8bit": 207.0,
+          "stress_contrast_8bit": 226.0,
+          "psnr_db": 27.953
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 679,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9935,
+          "reference_contrast_8bit": 191.32,
+          "stress_contrast_8bit": 209.0,
+          "psnr_db": 28.762
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1314,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9949,
+          "reference_contrast_8bit": 192.0,
+          "stress_contrast_8bit": 212.0,
+          "psnr_db": 28.606
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 931,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9955,
+          "reference_contrast_8bit": 199.5,
+          "stress_contrast_8bit": 222.0,
+          "psnr_db": 29.164
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 746,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 195.62,
+          "stress_contrast_8bit": 218.0,
+          "psnr_db": 28.653
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9951,
+          "reference_contrast_8bit": 208.42,
+          "stress_contrast_8bit": 232.0,
+          "psnr_db": 27.084
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 353,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9937,
+          "reference_contrast_8bit": 202.4,
+          "stress_contrast_8bit": 224.0,
+          "psnr_db": 28.845
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 408,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9907,
+          "reference_contrast_8bit": 190.0,
+          "stress_contrast_8bit": 208.22,
+          "psnr_db": 27.455
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 401,
+          "contrast_retained": 1.0797,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 1066,
+          "contrast_retained": 1.0384,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 45,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1492,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9943,
+          "reference_contrast_8bit": 208.1,
+          "stress_contrast_8bit": 226.82,
+          "psnr_db": 27.895
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 666,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9932,
+          "reference_contrast_8bit": 190.32,
+          "stress_contrast_8bit": 206.0,
+          "psnr_db": 29.105
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1311,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9948,
+          "reference_contrast_8bit": 195.0,
+          "stress_contrast_8bit": 214.0,
+          "psnr_db": 28.725
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 947,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9953,
+          "reference_contrast_8bit": 200.0,
+          "stress_contrast_8bit": 222.0,
+          "psnr_db": 29.296
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 755,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 197.0,
+          "stress_contrast_8bit": 217.0,
+          "psnr_db": 28.875
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 456,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.994,
+          "reference_contrast_8bit": 206.0,
+          "stress_contrast_8bit": 229.0,
+          "psnr_db": 26.798
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 347,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9933,
+          "reference_contrast_8bit": 200.4,
+          "stress_contrast_8bit": 224.0,
+          "psnr_db": 28.51
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 418,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9894,
+          "reference_contrast_8bit": 190.22,
+          "stress_contrast_8bit": 207.0,
+          "psnr_db": 27.122
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 428,
+          "contrast_retained": 1.0799,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 1142,
+          "contrast_retained": 1.0365,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 46,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1484,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9938,
+          "reference_contrast_8bit": 209.0,
+          "stress_contrast_8bit": 227.0,
+          "psnr_db": 27.732
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 670,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9927,
+          "reference_contrast_8bit": 190.0,
+          "stress_contrast_8bit": 206.0,
+          "psnr_db": 28.678
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1317,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9948,
+          "reference_contrast_8bit": 191.0,
+          "stress_contrast_8bit": 213.0,
+          "psnr_db": 28.365
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 932,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9954,
+          "reference_contrast_8bit": 199.0,
+          "stress_contrast_8bit": 222.0,
+          "psnr_db": 28.904
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 742,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 195.0,
+          "stress_contrast_8bit": 218.62,
+          "psnr_db": 28.433
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9951,
+          "reference_contrast_8bit": 207.0,
+          "stress_contrast_8bit": 232.0,
+          "psnr_db": 26.962
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 343,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9928,
+          "reference_contrast_8bit": 202.4,
+          "stress_contrast_8bit": 221.74,
+          "psnr_db": 28.507
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 411,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9884,
+          "reference_contrast_8bit": 190.0,
+          "stress_contrast_8bit": 207.0,
+          "psnr_db": 27.058
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 448,
+          "contrast_retained": 1.0827,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 1155,
+          "contrast_retained": 1.0376,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 47,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1486,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.994,
+          "reference_contrast_8bit": 209.0,
+          "stress_contrast_8bit": 227.0,
+          "psnr_db": 27.853
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 677,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9925,
+          "reference_contrast_8bit": 191.32,
+          "stress_contrast_8bit": 206.0,
+          "psnr_db": 28.821
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1325,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9943,
+          "reference_contrast_8bit": 193.0,
+          "stress_contrast_8bit": 213.0,
+          "psnr_db": 28.285
+        },
+        "ers_kw": {
+          "passed": true,
+          "edge_pixels_reference": 931,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9954,
+          "reference_contrast_8bit": 201.0,
+          "stress_contrast_8bit": 222.0,
+          "psnr_db": 29.046
+        },
+        "throttle": {
+          "passed": true,
+          "edge_pixels_reference": 743,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9961,
+          "reference_contrast_8bit": 196.0,
+          "stress_contrast_8bit": 218.62,
+          "psnr_db": 28.593
+        },
+        "harvest": {
+          "passed": true,
+          "edge_pixels_reference": 467,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9951,
+          "reference_contrast_8bit": 208.42,
+          "stress_contrast_8bit": 232.0,
+          "psnr_db": 27.085
+        },
+        "coast": {
+          "passed": true,
+          "edge_pixels_reference": 347,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9927,
+          "reference_contrast_8bit": 202.7,
+          "stress_contrast_8bit": 221.74,
+          "psnr_db": 28.447
+        },
+        "deploy": {
+          "passed": true,
+          "edge_pixels_reference": 416,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9876,
+          "reference_contrast_8bit": 189.22,
+          "stress_contrast_8bit": 206.0,
+          "psnr_db": 26.715
+        }
+      },
+      "traces": {
+        "throttle_trace": {
+          "visible_source_pixels": 473,
+          "contrast_retained": 1.0851,
+          "passed": true
+        },
+        "ers_trace": {
+          "visible_source_pixels": 1152,
+          "contrast_retained": 1.0372,
+          "passed": true
+        }
+      }
+    },
+    {
+      "frame": 48,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1497,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.995,
+          "reference_contrast_8bit": 217.0,
+          "stress_contrast_8bit": 241.0,
+          "psnr_db": 27.845
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 648,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9947,
+          "reference_contrast_8bit": 214.0,
+          "stress_contrast_8bit": 235.0,
+          "psnr_db": 28.57
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1238,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9954,
+          "reference_contrast_8bit": 207.0,
+          "stress_contrast_8bit": 228.0,
+          "psnr_db": 27.848
+        },
+        "front_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 603,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9943,
+          "reference_contrast_8bit": 182.0,
+          "stress_contrast_8bit": 202.0,
+          "psnr_db": 29.076
+        },
+        "rear_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 548,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9944,
+          "reference_contrast_8bit": 180.32,
+          "stress_contrast_8bit": 200.32,
+          "psnr_db": 29.43
+        }
+      },
+      "traces": {}
+    },
+    {
+      "frame": 49,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1497,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9949,
+          "reference_contrast_8bit": 216.0,
+          "stress_contrast_8bit": 241.0,
+          "psnr_db": 27.738
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 661,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9939,
+          "reference_contrast_8bit": 213.0,
+          "stress_contrast_8bit": 236.0,
+          "psnr_db": 28.192
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1233,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9949,
+          "reference_contrast_8bit": 207.0,
+          "stress_contrast_8bit": 227.0,
+          "psnr_db": 27.404
+        },
+        "front_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 613,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9942,
+          "reference_contrast_8bit": 183.0,
+          "stress_contrast_8bit": 202.32,
+          "psnr_db": 28.911
+        },
+        "rear_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 549,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9945,
+          "reference_contrast_8bit": 181.32,
+          "stress_contrast_8bit": 200.0,
+          "psnr_db": 29.554
+        }
+      },
+      "traces": {}
+    },
+    {
+      "frame": 50,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1499,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9948,
+          "reference_contrast_8bit": 217.82,
+          "stress_contrast_8bit": 241.0,
+          "psnr_db": 27.753
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 654,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9944,
+          "reference_contrast_8bit": 213.0,
+          "stress_contrast_8bit": 236.0,
+          "psnr_db": 28.483
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1238,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9954,
+          "reference_contrast_8bit": 207.0,
+          "stress_contrast_8bit": 228.0,
+          "psnr_db": 27.839
+        },
+        "front_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 597,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.994,
+          "reference_contrast_8bit": 182.0,
+          "stress_contrast_8bit": 201.0,
+          "psnr_db": 29.126
+        },
+        "rear_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 549,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9935,
+          "reference_contrast_8bit": 182.0,
+          "stress_contrast_8bit": 200.0,
+          "psnr_db": 29.086
+        }
+      },
+      "traces": {}
+    },
+    {
+      "frame": 51,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1500,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9949,
+          "reference_contrast_8bit": 217.0,
+          "stress_contrast_8bit": 241.0,
+          "psnr_db": 27.72
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 653,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9939,
+          "reference_contrast_8bit": 213.0,
+          "stress_contrast_8bit": 235.6,
+          "psnr_db": 28.32
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1238,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9955,
+          "reference_contrast_8bit": 207.0,
+          "stress_contrast_8bit": 228.0,
+          "psnr_db": 27.842
+        },
+        "front_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 664,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9933,
+          "reference_contrast_8bit": 182.0,
+          "stress_contrast_8bit": 201.0,
+          "psnr_db": 28.815
+        },
+        "rear_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 620,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9928,
+          "reference_contrast_8bit": 181.0,
+          "stress_contrast_8bit": 202.0,
+          "psnr_db": 28.632
+        }
+      },
+      "traces": {}
+    },
+    {
+      "frame": 52,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1493,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9949,
+          "reference_contrast_8bit": 216.0,
+          "stress_contrast_8bit": 241.0,
+          "psnr_db": 27.719
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 648,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.994,
+          "reference_contrast_8bit": 212.0,
+          "stress_contrast_8bit": 235.0,
+          "psnr_db": 28.296
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1188,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9953,
+          "reference_contrast_8bit": 207.0,
+          "stress_contrast_8bit": 227.2,
+          "psnr_db": 27.84
+        },
+        "front_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 664,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9937,
+          "reference_contrast_8bit": 183.32,
+          "stress_contrast_8bit": 202.0,
+          "psnr_db": 28.863
+        },
+        "rear_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 615,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9938,
+          "reference_contrast_8bit": 184.0,
+          "stress_contrast_8bit": 202.32,
+          "psnr_db": 29.322
+        }
+      },
+      "traces": {}
+    },
+    {
+      "frame": 53,
+      "labels": {
+        "simulation_tag": {
+          "passed": true,
+          "edge_pixels_reference": 1499,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9948,
+          "reference_contrast_8bit": 217.82,
+          "stress_contrast_8bit": 241.0,
+          "psnr_db": 27.77
+        },
+        "sim_time_s": {
+          "passed": true,
+          "edge_pixels_reference": 656,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9939,
+          "reference_contrast_8bit": 213.0,
+          "stress_contrast_8bit": 235.0,
+          "psnr_db": 28.254
+        },
+        "mode": {
+          "passed": true,
+          "edge_pixels_reference": 1238,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9954,
+          "reference_contrast_8bit": 207.0,
+          "stress_contrast_8bit": 228.0,
+          "psnr_db": 27.824
+        },
+        "front_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 660,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9932,
+          "reference_contrast_8bit": 183.0,
+          "stress_contrast_8bit": 201.32,
+          "psnr_db": 28.596
+        },
+        "rear_flap_deg": {
+          "passed": true,
+          "edge_pixels_reference": 614,
+          "edge_retention_1px": 1.0,
+          "luma_correlation": 0.9934,
+          "reference_contrast_8bit": 181.32,
+          "stress_contrast_8bit": 200.0,
+          "psnr_db": 28.727
+        }
+      },
+      "traces": {}
+    }
+  ]
+}

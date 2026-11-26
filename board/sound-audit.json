@@ -1,0 +1,59 @@
+{
+  "sample_rate": 48000,
+  "channels": 2,
+  "bit_depth": 24,
+  "samples_per_channel": 614400,
+  "seconds": 12.8,
+  "synthesis": "Continuous two-period synthesis, second period retained; circular noise and control smoothing.",
+  "phase_closure_frequency_adjustment": {
+    "crank_hz": 0.0,
+    "turbo_hz": -0.001189493946753828,
+    "strip_crossing_hz": 0.0
+  },
+  "mastering": {
+    "input_i": "-14.34",
+    "input_tp": "-1.94",
+    "input_lra": "4.90",
+    "input_thresh": "-24.34",
+    "output_i": "-14.21",
+    "output_tp": "-1.82",
+    "output_lra": "4.90",
+    "output_thresh": "-24.21",
+    "normalization_type": "linear",
+    "target_offset": "0.21"
+  },
+  "measured_input": {
+    "input_i": "-14.12",
+    "input_tp": "-1.87",
+    "input_lra": "4.90",
+    "input_thresh": "-24.12",
+    "output_i": "-13.42",
+    "output_tp": "-1.50",
+    "output_lra": "4.00",
+    "output_thresh": "-23.42",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.58"
+  },
+  "post_measurement_trim_db": 0.21000000000000085,
+  "actuator_latch_gain_db": 6.736696525404158,
+  "ebur128_stereo": {
+    "lufs": -14.0,
+    "true_peak_dbtp": -1.5
+  },
+  "ebur128_mono": {
+    "lufs": -17.1,
+    "true_peak_dbtp": -2.2
+  },
+  "stem_sum_error_peak": 3.5762786865234375e-07,
+  "master_gain_db": -5.331211739383386,
+  "data_peak_relative_to_machine_db": -18.0,
+  "side_below_200hz_relative_to_mid_db": -141.771604369332,
+  "seam_sample_step": [
+    -0.007976889610290527,
+    0.022711634635925293
+  ],
+  "ordinary_step_p99": [
+    0.0758899807929993,
+    0.06568723201751714
+  ]
+}

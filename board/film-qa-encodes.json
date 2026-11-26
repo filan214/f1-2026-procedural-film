@@ -1,0 +1,126 @@
+{
+  "instagram": {
+    "video": {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "color_range": "tv",
+      "profile": "High",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_read_frames": "384",
+      "duration": "12.800000",
+      "bit_rate": "15913398"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "profile": "LC",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "12.800000",
+      "bit_rate": "317620"
+    },
+    "container_duration_s": "12.800000",
+    "size_bytes": 25985736,
+    "target_video_bit_rate": 16000000,
+    "rate_control": "two-pass constrained average bitrate"
+  },
+  "master": {
+    "video": {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "color_range": "tv",
+      "profile": "High",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_read_frames": "384",
+      "duration": "12.800000",
+      "bit_rate": "6800091"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "profile": "LC",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "12.800000",
+      "bit_rate": "317620"
+    },
+    "container_duration_s": "12.800000",
+    "size_bytes": 11404477
+  },
+  "clean": {
+    "video": {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "color_range": "tv",
+      "profile": "High",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_read_frames": "384",
+      "duration": "12.800000",
+      "bit_rate": "6734898"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "profile": "LC",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "12.800000",
+      "bit_rate": "317620"
+    },
+    "container_duration_s": "12.800000",
+    "size_bytes": 11300041
+  },
+  "stress": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "color_range": "tv",
+      "profile": "High",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_read_frames": "384",
+      "duration": "12.800000",
+      "bit_rate": "2507380"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "profile": "LC",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "12.800000",
+      "bit_rate": "317620"
+    },
+    "container_duration_s": "12.800000",
+    "size_bytes": 4536057,
+    "target_video_bit_rate": 2500000,
+    "rate_control": "two-pass constrained average bitrate"
+  },
+  "audio_payload_sha256": {
+    "instagram.mp4": "SHA256=7f508ff2bf826841728036ee2407a0216c2699af54b9ea5453731a989defa94c",
+    "master.mp4": "SHA256=7f508ff2bf826841728036ee2407a0216c2699af54b9ea5453731a989defa94c",
+    "clean.mp4": "SHA256=7f508ff2bf826841728036ee2407a0216c2699af54b9ea5453731a989defa94c",
+    "stress.mp4": "SHA256=7f508ff2bf826841728036ee2407a0216c2699af54b9ea5453731a989defa94c"
+  },
+  "source_transfer": "full-range sRGB PNG to limited-range BT.709, yuv420p",
+  "ffmpeg": "ffmpeg version 8.1.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+}

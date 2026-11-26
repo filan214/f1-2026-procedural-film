@@ -1,0 +1,385 @@
+{
+  "frame_size": [
+    1080,
+    1920
+  ],
+  "safe_box": [
+    54,
+    250,
+    1026,
+    1500
+  ],
+  "source_table_sha256": "7a64460b09608ba1062f20d2d143a375763b905fb16f7e21ad5847bf9568367a",
+  "frames": {
+    "0": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "speed_kph",
+          "text": "309 km/h",
+          "box": [
+            68.0,
+            1386.0,
+            204.0,
+            1412.0
+          ],
+          "column": "speed_kph",
+          "value": 308.77992531348923,
+          "format": ".0f",
+          "unit": " km/h",
+          "prefix": ""
+        }
+      ],
+      "graphics": [
+        {
+          "name": "fictional_circuit",
+          "box": [
+            68.0,
+            1273.0,
+            284.0,
+            1307.41
+          ]
+        },
+        {
+          "name": "track_position",
+          "box": [
+            145.32,
+            1301.49,
+            153.32,
+            1309.49
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "48": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "mode",
+          "text": "CORNER MODE",
+          "box": [
+            68.0,
+            1288.0,
+            258.0,
+            1316.5
+          ],
+          "column": "mode",
+          "value": "Corner"
+        },
+        {
+          "name": "front_flap_deg",
+          "text": "FRONT  4.0°",
+          "box": [
+            68.0,
+            1384.0,
+            227.5,
+            1402.0
+          ],
+          "column": "front_flap_deg",
+          "value": 4.0,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "FRONT  "
+        },
+        {
+          "name": "rear_flap_deg",
+          "text": "REAR  7.0°",
+          "box": [
+            344.0,
+            1384.0,
+            489.0,
+            1402.0
+          ],
+          "column": "rear_flap_deg",
+          "value": 7.0,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "REAR  "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "mode_flip_underline",
+          "box": [
+            66.0,
+            1325.5,
+            260.0,
+            1329.5
+          ]
+        },
+        {
+          "name": "FRONT_angle_rail",
+          "box": [
+            67.0,
+            1443.0,
+            289.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "FRONT_angle_tick",
+          "box": [
+            67.0,
+            1434.0,
+            69.0,
+            1454.0
+          ]
+        },
+        {
+          "name": "REAR_angle_rail",
+          "box": [
+            343.0,
+            1443.0,
+            565.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "REAR_angle_tick",
+          "box": [
+            343.0,
+            1434.0,
+            345.0,
+            1454.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "90": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "part_name",
+          "text": "ENERGY STORE",
+          "box": [
+            636.0,
+            1016.0,
+            796.5,
+            1039.0
+          ],
+          "part_id": "B32",
+          "anchor": [
+            466.921,
+            868.119
+          ],
+          "part_box": [
+            323.544684,
+            838.803218,
+            479.944255,
+            916.704801
+          ],
+          "plane_y_m": -0.07626388287020536,
+          "part_y_m": -0.27274677040933676,
+          "anchor_y_m": -0.0759
+        }
+      ],
+      "graphics": [
+        {
+          "name": "part_leader",
+          "box": [
+            464.92,
+            866.12,
+            628.0,
+            1029.5
+          ],
+          "part_id": "B32",
+          "anchor": [
+            466.921,
+            868.119
+          ],
+          "plane_y_m": -0.07626388287020536,
+          "part_y_m": -0.27274677040933676,
+          "anchor_y_m": -0.0759
+        },
+        {
+          "name": "attachment",
+          "box": [
+            463.92,
+            865.12,
+            469.92,
+            871.12
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "150": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "speed_kph",
+          "text": "126 km/h",
+          "box": [
+            68.0,
+            1328.0,
+            204.0,
+            1354.0
+          ],
+          "column": "speed_kph",
+          "value": 125.99999999999964,
+          "format": ".0f",
+          "unit": " km/h",
+          "prefix": ""
+        },
+        {
+          "name": "ay_g",
+          "text": "LAT   +1.99 g",
+          "box": [
+            68.0,
+            1385.0,
+            256.5,
+            1407.0
+          ],
+          "column": "ay_g",
+          "value": 1.9911445324203088,
+          "format": "+.2f",
+          "unit": " g",
+          "prefix": "LAT   "
+        },
+        {
+          "name": "steer_center_deg",
+          "text": "STEER +3.1°",
+          "box": [
+            68.0,
+            1434.0,
+            227.5,
+            1452.0
+          ],
+          "column": "steer_center_deg",
+          "value": 3.10216047243242,
+          "format": "+.1f",
+          "unit": "°",
+          "prefix": "STEER "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "steering_arc",
+          "box": [
+            427.44,
+            1366.0,
+            566.56,
+            1401.44
+          ]
+        },
+        {
+          "name": "steering_pointer",
+          "box": [
+            436.19,
+            1389.82,
+            498.0,
+            1455.0
+          ],
+          "column": "steer_wheel_deg",
+          "value": 43.43024661405388,
+          "road_angle_deg": 3.10216047243242
+        }
+      ],
+      "composited": true
+    },
+    "210": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "power_direction",
+          "text": "DEPLOY",
+          "box": [
+            68.0,
+            1324.0,
+            172.0,
+            1352.5
+          ]
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  +141 kW",
+          "box": [
+            68.0,
+            1390.0,
+            306.0,
+            1411.0
+          ],
+          "column": "ers_kw",
+          "value": 140.81308516895078,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "rear_power_arrow",
+          "box": [
+            412.37,
+            957.45,
+            427.21,
+            970.02
+          ],
+          "path": "l",
+          "column": "ers_kw",
+          "value": 140.81308516895078
+        },
+        {
+          "name": "rear_power_arrow",
+          "box": [
+            581.03,
+            892.9,
+            595.89,
+            905.38
+          ],
+          "path": "l",
+          "column": "ers_kw",
+          "value": 140.81308516895078
+        }
+      ],
+      "composited": true
+    }
+  }
+}

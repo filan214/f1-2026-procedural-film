@@ -1,0 +1,20 @@
+{
+  "rows": 384,
+  "numeric_columns_compared": 54,
+  "worst_csv_rounding_absolute": 0.0,
+  "apex_frame": 150,
+  "brake_on_frame": 48,
+  "frame_48_mode": "Corner",
+  "frame_252_mode": "Straight",
+  "power_range_kw": [
+    -350.0,
+    258.7916159861798
+  ],
+  "es_swing_mj": 0.9593879984115419,
+  "violations": {
+    "absolute_power": 0,
+    "ordinary_deploy_taper": 0,
+    "braking_in_straight_mode": 0,
+    "superclip_while_off_full_throttle": 0
+  }
+}

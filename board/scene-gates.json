@@ -1,0 +1,3558 @@
+{
+  "schema": "mode-switch.scene-gates.v1",
+  "tracker_frames": 385,
+  "model_vertices": 4069628,
+  "model_polygons": 4078245,
+  "provenance": {
+    "board/track2d.json": "bc7d74106c9838e9d32b435c7c83395fe05043de7e9a70cc22917a7795c7a6f7",
+    "board/track.json": "ce9602b8ce9c3abbacc4e20d7a428d8605ba40db7f0ea814d63eafceef73c4fa",
+    "board/parts.json": "d9bef4ce4868862a3de3f907700e2a7ad4a555dc127a31ecee819ca0a6d4b6c1",
+    "sim/dimensions.json": "65fa9c7c19929b6f8cb02e675a546d9aa874faf202e7302af59a95626891476a",
+    "sim/cycle.npz": "7a64460b09608ba1062f20d2d143a375763b905fb16f7e21ad5847bf9568367a",
+    "deliver/Mode Switch.blend": "8ed843aa087ebdb9dc93a03de0a73f80ca6074d1ab0472c250cefe1b4ad1f4cc"
+  },
+  "full_mesh_extent_check": {
+    "method": "Convex hulls of every authored mesh are combined only across exactly identical sampled object matrices. All hull vertices are projected with the evaluated camera and rig matrices on all 385 samples. Boxes cover complete geometry before shader clipping, motion blur, reflections or occlusion.",
+    "assembly_and_rigid_transform_groups": 98,
+    "authored_mesh_extents_xyz_m": [
+      -0.95041,
+      -2.331892,
+      -0.000344,
+      0.95041,
+      2.924893,
+      1.031
+    ],
+    "retained_anchor_max_coordinate_error_px": 0.0005,
+    "minimum_nominal_difference_xyz_m": [
+      -0.00041,
+      -0.001892,
+      -0.000344
+    ],
+    "maximum_nominal_difference_xyz_m": [
+      0.00041,
+      -0.000107,
+      -0.009
+    ]
+  },
+  "projection": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "box_order": [
+      "left",
+      "top",
+      "right",
+      "bottom"
+    ],
+    "method": "Edge step is the largest absolute displacement of a box edge. The second difference is the change in that signed step. Screen-centre motion is the Euclidean displacement of the midpoint. Camera transitions are excluded from within-shot derivatives.",
+    "within_shots": {
+      "Plan \u00b7 hook": {
+        "frames": [
+          0,
+          23
+        ],
+        "incoming_tracker_boxes": {
+          "overall": {
+            "step": {
+              "max_edge_px": 0.006,
+              "edge": "bottom",
+              "ending_frame": 18,
+              "max_centre_distance_px": 0.0035,
+              "centre_peak_ending_frame": 18,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.002,
+              "edge": "bottom",
+              "ending_frame": 14,
+              "max_centre_distance_px": 0.001,
+              "centre_peak_ending_frame": 15,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.003,
+              "edge": "bottom",
+              "ending_frame": 16,
+              "max_centre_distance_px": 0.0025,
+              "centre_peak_ending_frame": 16,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.002,
+              "edge": "top",
+              "ending_frame": 16,
+              "max_centre_distance_px": 0.0015,
+              "centre_peak_ending_frame": 16,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        },
+        "all_mesh_vertices": {
+          "overall": {
+            "step": {
+              "max_edge_px": 0.005818,
+              "edge": "bottom",
+              "ending_frame": 18,
+              "max_centre_distance_px": 0.003298,
+              "centre_peak_ending_frame": 18,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.001254,
+              "edge": "bottom",
+              "ending_frame": 13,
+              "max_centre_distance_px": 0.000711,
+              "centre_peak_ending_frame": 13,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.0037,
+              "edge": "bottom",
+              "ending_frame": 18,
+              "max_centre_distance_px": 0.002419,
+              "centre_peak_ending_frame": 18,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.000798,
+              "edge": "bottom",
+              "ending_frame": 13,
+              "max_centre_distance_px": 0.000521,
+              "centre_peak_ending_frame": 13,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "tyres": {
+            "step": {
+              "max_edge_px": 0.000369,
+              "edge": "bottom",
+              "ending_frame": 8,
+              "max_centre_distance_px": 0.000238,
+              "centre_peak_ending_frame": 8,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.000726,
+              "edge": "bottom",
+              "ending_frame": 14,
+              "max_centre_distance_px": 0.000434,
+              "centre_peak_ending_frame": 9,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "without_tyres": {
+            "step": {
+              "max_edge_px": 0.005818,
+              "edge": "bottom",
+              "ending_frame": 18,
+              "max_centre_distance_px": 0.003298,
+              "centre_peak_ending_frame": 18,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.001254,
+              "edge": "bottom",
+              "ending_frame": 13,
+              "max_centre_distance_px": 0.000711,
+              "centre_peak_ending_frame": 13,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        }
+      },
+      "Plan \u00b7 superclip": {
+        "frames": [
+          24,
+          47
+        ],
+        "incoming_tracker_boxes": {
+          "overall": {
+            "step": {
+              "max_edge_px": 1.895,
+              "edge": "top",
+              "ending_frame": 37,
+              "max_centre_distance_px": 0.015,
+              "centre_peak_ending_frame": 26,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.282,
+              "edge": "top",
+              "ending_frame": 26,
+              "max_centre_distance_px": 0.009,
+              "centre_peak_ending_frame": 26,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 1.872,
+              "edge": "top",
+              "ending_frame": 37,
+              "max_centre_distance_px": 0.2255,
+              "centre_peak_ending_frame": 37,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.277,
+              "edge": "top",
+              "ending_frame": 26,
+              "max_centre_distance_px": 0.037,
+              "centre_peak_ending_frame": 26,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        },
+        "all_mesh_vertices": {
+          "overall": {
+            "step": {
+              "max_edge_px": 1.895587,
+              "edge": "top",
+              "ending_frame": 37,
+              "max_centre_distance_px": 0.014721,
+              "centre_peak_ending_frame": 26,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.28103,
+              "edge": "top",
+              "ending_frame": 26,
+              "max_centre_distance_px": 0.008536,
+              "centre_peak_ending_frame": 26,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 1.872623,
+              "edge": "top",
+              "ending_frame": 37,
+              "max_centre_distance_px": 0.225891,
+              "centre_peak_ending_frame": 37,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.27858,
+              "edge": "top",
+              "ending_frame": 26,
+              "max_centre_distance_px": 0.039485,
+              "centre_peak_ending_frame": 26,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "tyres": {
+            "step": {
+              "max_edge_px": 1.685182,
+              "edge": "bottom",
+              "ending_frame": 37,
+              "max_centre_distance_px": 0.213973,
+              "centre_peak_ending_frame": 37,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.248409,
+              "edge": "bottom",
+              "ending_frame": 26,
+              "max_centre_distance_px": 0.031574,
+              "centre_peak_ending_frame": 26,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "without_tyres": {
+            "step": {
+              "max_edge_px": 1.895587,
+              "edge": "top",
+              "ending_frame": 37,
+              "max_centre_distance_px": 0.014721,
+              "centre_peak_ending_frame": 26,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.28103,
+              "edge": "top",
+              "ending_frame": 26,
+              "max_centre_distance_px": 0.008536,
+              "centre_peak_ending_frame": 26,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        }
+      },
+      "Front \u00b7 actuation": {
+        "frames": [
+          48,
+          59
+        ],
+        "incoming_tracker_boxes": {
+          "overall": {
+            "step": {
+              "max_edge_px": 1.325,
+              "edge": "top",
+              "ending_frame": 54,
+              "max_centre_distance_px": 0.454146,
+              "centre_peak_ending_frame": 54,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.987,
+              "edge": "top",
+              "ending_frame": 53,
+              "max_centre_distance_px": 0.592802,
+              "centre_peak_ending_frame": 53,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.616,
+              "edge": "bottom",
+              "ending_frame": 51,
+              "max_centre_distance_px": 0.317525,
+              "centre_peak_ending_frame": 51,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.294,
+              "edge": "bottom",
+              "ending_frame": 50,
+              "max_centre_distance_px": 0.150021,
+              "centre_peak_ending_frame": 50,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        },
+        "all_mesh_vertices": {
+          "overall": {
+            "step": {
+              "max_edge_px": 1.324316,
+              "edge": "top",
+              "ending_frame": 54,
+              "max_centre_distance_px": 0.454318,
+              "centre_peak_ending_frame": 54,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.987323,
+              "edge": "top",
+              "ending_frame": 53,
+              "max_centre_distance_px": 0.52757,
+              "centre_peak_ending_frame": 53,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.607315,
+              "edge": "bottom",
+              "ending_frame": 51,
+              "max_centre_distance_px": 0.313614,
+              "centre_peak_ending_frame": 51,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.290934,
+              "edge": "bottom",
+              "ending_frame": 50,
+              "max_centre_distance_px": 0.147694,
+              "centre_peak_ending_frame": 50,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "tyres": {
+            "step": {
+              "max_edge_px": 0.000414,
+              "edge": "bottom",
+              "ending_frame": 51,
+              "max_centre_distance_px": 0.000192,
+              "centre_peak_ending_frame": 49,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.000655,
+              "edge": "bottom",
+              "ending_frame": 52,
+              "max_centre_distance_px": 0.000356,
+              "centre_peak_ending_frame": 56,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "without_tyres": {
+            "step": {
+              "max_edge_px": 1.324316,
+              "edge": "top",
+              "ending_frame": 54,
+              "max_centre_distance_px": 0.454322,
+              "centre_peak_ending_frame": 54,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.987323,
+              "edge": "top",
+              "ending_frame": 53,
+              "max_centre_distance_px": 0.52757,
+              "centre_peak_ending_frame": 53,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        }
+      },
+      "Front \u00b7 section track": {
+        "frames": [
+          60,
+          119
+        ],
+        "incoming_tracker_boxes": {
+          "overall": {
+            "step": {
+              "max_edge_px": 1.912,
+              "edge": "left",
+              "ending_frame": 115,
+              "max_centre_distance_px": 0.857957,
+              "centre_peak_ending_frame": 115,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 3.182,
+              "edge": "left",
+              "ending_frame": 115,
+              "max_centre_distance_px": 1.608006,
+              "centre_peak_ending_frame": 115,
+              "edge_over_2_end_frames": [
+                [
+                  114,
+                  118
+                ]
+              ],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 1.951,
+              "edge": "right",
+              "ending_frame": 88,
+              "max_centre_distance_px": 1.3021,
+              "centre_peak_ending_frame": 69,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.336,
+              "edge": "left",
+              "ending_frame": 90,
+              "max_centre_distance_px": 0.244148,
+              "centre_peak_ending_frame": 78,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        },
+        "all_mesh_vertices": {
+          "overall": {
+            "step": {
+              "max_edge_px": 1.04631,
+              "edge": "left",
+              "ending_frame": 89,
+              "max_centre_distance_px": 0.197133,
+              "centre_peak_ending_frame": 81,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.139778,
+              "edge": "bottom",
+              "ending_frame": 82,
+              "max_centre_distance_px": 0.074287,
+              "centre_peak_ending_frame": 82,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 1.910744,
+              "edge": "right",
+              "ending_frame": 88,
+              "max_centre_distance_px": 1.300508,
+              "centre_peak_ending_frame": 69,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.270474,
+              "edge": "top",
+              "ending_frame": 78,
+              "max_centre_distance_px": 0.241657,
+              "centre_peak_ending_frame": 78,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "tyres": {
+            "step": {
+              "max_edge_px": 1.04631,
+              "edge": "left",
+              "ending_frame": 89,
+              "max_centre_distance_px": 0.455859,
+              "centre_peak_ending_frame": 91,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.070106,
+              "edge": "left",
+              "ending_frame": 62,
+              "max_centre_distance_px": 0.030778,
+              "centre_peak_ending_frame": 119,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "without_tyres": {
+            "step": {
+              "max_edge_px": 0.999707,
+              "edge": "left",
+              "ending_frame": 89,
+              "max_centre_distance_px": 0.188781,
+              "centre_peak_ending_frame": 78,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.139778,
+              "edge": "bottom",
+              "ending_frame": 82,
+              "max_centre_distance_px": 0.07421,
+              "centre_peak_ending_frame": 82,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        }
+      },
+      "Plan \u00b7 apex": {
+        "frames": [
+          120,
+          179
+        ],
+        "incoming_tracker_boxes": {
+          "overall": {
+            "step": {
+              "max_edge_px": 0.105,
+              "edge": "right",
+              "ending_frame": 167,
+              "max_centre_distance_px": 0.068566,
+              "centre_peak_ending_frame": 149,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.147,
+              "edge": "right",
+              "ending_frame": 149,
+              "max_centre_distance_px": 0.136501,
+              "centre_peak_ending_frame": 149,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.029,
+              "edge": "left",
+              "ending_frame": 162,
+              "max_centre_distance_px": 0.028609,
+              "centre_peak_ending_frame": 162,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.005,
+              "edge": "right",
+              "ending_frame": 160,
+              "max_centre_distance_px": 0.005408,
+              "centre_peak_ending_frame": 160,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        },
+        "all_mesh_vertices": {
+          "overall": {
+            "step": {
+              "max_edge_px": 0.060282,
+              "edge": "left",
+              "ending_frame": 121,
+              "max_centre_distance_px": 0.01267,
+              "centre_peak_ending_frame": 159,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.006917,
+              "edge": "bottom",
+              "ending_frame": 160,
+              "max_centre_distance_px": 0.003893,
+              "centre_peak_ending_frame": 160,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.028673,
+              "edge": "left",
+              "ending_frame": 163,
+              "max_centre_distance_px": 0.028258,
+              "centre_peak_ending_frame": 163,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.004824,
+              "edge": "left",
+              "ending_frame": 159,
+              "max_centre_distance_px": 0.004902,
+              "centre_peak_ending_frame": 160,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "tyres": {
+            "step": {
+              "max_edge_px": 0.060282,
+              "edge": "left",
+              "ending_frame": 121,
+              "max_centre_distance_px": 0.011898,
+              "centre_peak_ending_frame": 121,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.002751,
+              "edge": "left",
+              "ending_frame": 150,
+              "max_centre_distance_px": 0.000937,
+              "centre_peak_ending_frame": 169,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "without_tyres": {
+            "step": {
+              "max_edge_px": 0.051662,
+              "edge": "left",
+              "ending_frame": 121,
+              "max_centre_distance_px": 0.012668,
+              "centre_peak_ending_frame": 159,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.006917,
+              "edge": "bottom",
+              "ending_frame": 160,
+              "max_centre_distance_px": 0.003894,
+              "centre_peak_ending_frame": 160,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        }
+      },
+      "Rear \u00b7 power": {
+        "frames": [
+          180,
+          251
+        ],
+        "incoming_tracker_boxes": {
+          "overall": {
+            "step": {
+              "max_edge_px": 6.986,
+              "edge": "bottom",
+              "ending_frame": 221,
+              "max_centre_distance_px": 3.659715,
+              "centre_peak_ending_frame": 221,
+              "edge_over_2_end_frames": [
+                [
+                  183,
+                  184
+                ],
+                [
+                  194,
+                  198
+                ],
+                [
+                  200,
+                  200
+                ],
+                [
+                  204,
+                  205
+                ],
+                [
+                  218,
+                  218
+                ],
+                [
+                  221,
+                  222
+                ],
+                [
+                  226,
+                  226
+                ],
+                [
+                  230,
+                  231
+                ],
+                [
+                  233,
+                  233
+                ],
+                [
+                  235,
+                  235
+                ],
+                [
+                  237,
+                  239
+                ],
+                [
+                  251,
+                  251
+                ]
+              ],
+              "centre_over_2_end_frames": [
+                [
+                  196,
+                  196
+                ],
+                [
+                  205,
+                  205
+                ],
+                [
+                  221,
+                  222
+                ],
+                [
+                  230,
+                  231
+                ],
+                [
+                  237,
+                  239
+                ]
+              ]
+            },
+            "second_difference": {
+              "max_edge_px": 13.54,
+              "edge": "bottom",
+              "ending_frame": 222,
+              "max_centre_distance_px": 7.036149,
+              "centre_peak_ending_frame": 222,
+              "edge_over_2_end_frames": [
+                [
+                  183,
+                  185
+                ],
+                [
+                  190,
+                  190
+                ],
+                [
+                  193,
+                  208
+                ],
+                [
+                  210,
+                  211
+                ],
+                [
+                  213,
+                  214
+                ],
+                [
+                  216,
+                  216
+                ],
+                [
+                  218,
+                  218
+                ],
+                [
+                  221,
+                  228
+                ],
+                [
+                  230,
+                  240
+                ],
+                [
+                  243,
+                  243
+                ],
+                [
+                  245,
+                  245
+                ],
+                [
+                  249,
+                  249
+                ],
+                [
+                  251,
+                  251
+                ]
+              ],
+              "centre_over_2_end_frames": [
+                [
+                  183,
+                  184
+                ],
+                [
+                  194,
+                  197
+                ],
+                [
+                  204,
+                  206
+                ],
+                [
+                  221,
+                  223
+                ],
+                [
+                  225,
+                  226
+                ],
+                [
+                  230,
+                  231
+                ],
+                [
+                  237,
+                  240
+                ],
+                [
+                  251,
+                  251
+                ]
+              ]
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.166,
+              "edge": "left",
+              "ending_frame": 222,
+              "max_centre_distance_px": 0.029517,
+              "centre_peak_ending_frame": 229,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.011,
+              "edge": "left",
+              "ending_frame": 249,
+              "max_centre_distance_px": 0.003354,
+              "centre_peak_ending_frame": 244,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        },
+        "all_mesh_vertices": {
+          "overall": {
+            "step": {
+              "max_edge_px": 0.331434,
+              "edge": "left",
+              "ending_frame": 218,
+              "max_centre_distance_px": 0.075091,
+              "centre_peak_ending_frame": 218,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.017738,
+              "edge": "left",
+              "ending_frame": 250,
+              "max_centre_distance_px": 0.004152,
+              "centre_peak_ending_frame": 249,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.165955,
+              "edge": "left",
+              "ending_frame": 222,
+              "max_centre_distance_px": 0.029788,
+              "centre_peak_ending_frame": 230,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.010195,
+              "edge": "left",
+              "ending_frame": 248,
+              "max_centre_distance_px": 0.003157,
+              "centre_peak_ending_frame": 248,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "tyres": {
+            "step": {
+              "max_edge_px": 0.331434,
+              "edge": "left",
+              "ending_frame": 218,
+              "max_centre_distance_px": 0.043853,
+              "centre_peak_ending_frame": 218,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.017738,
+              "edge": "left",
+              "ending_frame": 250,
+              "max_centre_distance_px": 0.003677,
+              "centre_peak_ending_frame": 250,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "without_tyres": {
+            "step": {
+              "max_edge_px": 0.320276,
+              "edge": "left",
+              "ending_frame": 218,
+              "max_centre_distance_px": 0.062672,
+              "centre_peak_ending_frame": 200,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.019221,
+              "edge": "left",
+              "ending_frame": 188,
+              "max_centre_distance_px": 0.005082,
+              "centre_peak_ending_frame": 188,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        }
+      },
+      "Rear \u00b7 actuation": {
+        "frames": [
+          252,
+          275
+        ],
+        "incoming_tracker_boxes": {
+          "overall": {
+            "step": {
+              "max_edge_px": 6.65,
+              "edge": "bottom",
+              "ending_frame": 271,
+              "max_centre_distance_px": 3.455399,
+              "centre_peak_ending_frame": 271,
+              "edge_over_2_end_frames": [
+                [
+                  270,
+                  272
+                ],
+                [
+                  274,
+                  274
+                ]
+              ],
+              "centre_over_2_end_frames": [
+                [
+                  270,
+                  272
+                ]
+              ]
+            },
+            "second_difference": {
+              "max_edge_px": 11.667,
+              "edge": "bottom",
+              "ending_frame": 271,
+              "max_centre_distance_px": 6.019046,
+              "centre_peak_ending_frame": 271,
+              "edge_over_2_end_frames": [
+                [
+                  256,
+                  260
+                ],
+                [
+                  265,
+                  266
+                ],
+                [
+                  270,
+                  273
+                ],
+                [
+                  275,
+                  275
+                ]
+              ],
+              "centre_over_2_end_frames": [
+                [
+                  257,
+                  258
+                ],
+                [
+                  270,
+                  273
+                ],
+                [
+                  275,
+                  275
+                ]
+              ]
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.208,
+              "edge": "bottom",
+              "ending_frame": 258,
+              "max_centre_distance_px": 0.19701,
+              "centre_peak_ending_frame": 258,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.063,
+              "edge": "bottom",
+              "ending_frame": 256,
+              "max_centre_distance_px": 0.059502,
+              "centre_peak_ending_frame": 256,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        },
+        "all_mesh_vertices": {
+          "overall": {
+            "step": {
+              "max_edge_px": 0.166018,
+              "edge": "top",
+              "ending_frame": 258,
+              "max_centre_distance_px": 0.083035,
+              "centre_peak_ending_frame": 258,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.05093,
+              "edge": "top",
+              "ending_frame": 256,
+              "max_centre_distance_px": 0.025649,
+              "centre_peak_ending_frame": 256,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.208359,
+              "edge": "bottom",
+              "ending_frame": 258,
+              "max_centre_distance_px": 0.196737,
+              "centre_peak_ending_frame": 258,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.06354,
+              "edge": "bottom",
+              "ending_frame": 256,
+              "max_centre_distance_px": 0.06011,
+              "centre_peak_ending_frame": 256,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "tyres": {
+            "step": {
+              "max_edge_px": 0.000631,
+              "edge": "bottom",
+              "ending_frame": 266,
+              "max_centre_distance_px": 0.000409,
+              "centre_peak_ending_frame": 255,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.001202,
+              "edge": "bottom",
+              "ending_frame": 267,
+              "max_centre_distance_px": 0.000669,
+              "centre_peak_ending_frame": 255,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "without_tyres": {
+            "step": {
+              "max_edge_px": 0.220467,
+              "edge": "bottom",
+              "ending_frame": 258,
+              "max_centre_distance_px": 0.193242,
+              "centre_peak_ending_frame": 258,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.067467,
+              "edge": "bottom",
+              "ending_frame": 256,
+              "max_centre_distance_px": 0.059204,
+              "centre_peak_ending_frame": 256,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        }
+      },
+      "Plan \u00b7 exit": {
+        "frames": [
+          276,
+          335
+        ],
+        "incoming_tracker_boxes": {
+          "overall": {
+            "step": {
+              "max_edge_px": 0.865,
+              "edge": "bottom",
+              "ending_frame": 305,
+              "max_centre_distance_px": 0.001,
+              "centre_peak_ending_frame": 289,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.059,
+              "edge": "top",
+              "ending_frame": 278,
+              "max_centre_distance_px": 0.001,
+              "centre_peak_ending_frame": 289,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.854,
+              "edge": "top",
+              "ending_frame": 305,
+              "max_centre_distance_px": 0.103,
+              "centre_peak_ending_frame": 305,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.056,
+              "edge": "top",
+              "ending_frame": 279,
+              "max_centre_distance_px": 0.007,
+              "centre_peak_ending_frame": 335,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        },
+        "all_mesh_vertices": {
+          "overall": {
+            "step": {
+              "max_edge_px": 0.864864,
+              "edge": "bottom",
+              "ending_frame": 306,
+              "max_centre_distance_px": 0.000447,
+              "centre_peak_ending_frame": 300,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.058328,
+              "edge": "top",
+              "ending_frame": 278,
+              "max_centre_distance_px": 0.000111,
+              "centre_peak_ending_frame": 326,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.853578,
+              "edge": "top",
+              "ending_frame": 305,
+              "max_centre_distance_px": 0.102639,
+              "centre_peak_ending_frame": 305,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.05762,
+              "edge": "top",
+              "ending_frame": 278,
+              "max_centre_distance_px": 0.006985,
+              "centre_peak_ending_frame": 278,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "tyres": {
+            "step": {
+              "max_edge_px": 0.768579,
+              "edge": "bottom",
+              "ending_frame": 305,
+              "max_centre_distance_px": 0.09756,
+              "centre_peak_ending_frame": 305,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.051626,
+              "edge": "bottom",
+              "ending_frame": 278,
+              "max_centre_distance_px": 0.006598,
+              "centre_peak_ending_frame": 278,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "without_tyres": {
+            "step": {
+              "max_edge_px": 0.864864,
+              "edge": "bottom",
+              "ending_frame": 306,
+              "max_centre_distance_px": 0.000447,
+              "centre_peak_ending_frame": 300,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.058328,
+              "edge": "top",
+              "ending_frame": 278,
+              "max_centre_distance_px": 0.000111,
+              "centre_peak_ending_frame": 326,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        }
+      },
+      "Plan \u00b7 clean": {
+        "frames": [
+          336,
+          383
+        ],
+        "incoming_tracker_boxes": {
+          "overall": {
+            "step": {
+              "max_edge_px": 0.005,
+              "edge": "bottom",
+              "ending_frame": 372,
+              "max_centre_distance_px": 0.003,
+              "centre_peak_ending_frame": 376,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.002,
+              "edge": "bottom",
+              "ending_frame": 380,
+              "max_centre_distance_px": 0.0015,
+              "centre_peak_ending_frame": 380,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.003,
+              "edge": "bottom",
+              "ending_frame": 375,
+              "max_centre_distance_px": 0.002,
+              "centre_peak_ending_frame": 375,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.001,
+              "edge": "bottom",
+              "ending_frame": 370,
+              "max_centre_distance_px": 0.001,
+              "centre_peak_ending_frame": 381,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        },
+        "all_mesh_vertices": {
+          "overall": {
+            "step": {
+              "max_edge_px": 0.004853,
+              "edge": "bottom",
+              "ending_frame": 374,
+              "max_centre_distance_px": 0.002778,
+              "centre_peak_ending_frame": 375,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.000878,
+              "edge": "bottom",
+              "ending_frame": 380,
+              "max_centre_distance_px": 0.000498,
+              "centre_peak_ending_frame": 380,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "shell": {
+            "step": {
+              "max_edge_px": 0.003086,
+              "edge": "bottom",
+              "ending_frame": 374,
+              "max_centre_distance_px": 0.002044,
+              "centre_peak_ending_frame": 375,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.000558,
+              "edge": "bottom",
+              "ending_frame": 380,
+              "max_centre_distance_px": 0.000365,
+              "centre_peak_ending_frame": 380,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "tyres": {
+            "step": {
+              "max_edge_px": 0.000495,
+              "edge": "bottom",
+              "ending_frame": 365,
+              "max_centre_distance_px": 0.000268,
+              "centre_peak_ending_frame": 347,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.000862,
+              "edge": "bottom",
+              "ending_frame": 365,
+              "max_centre_distance_px": 0.000482,
+              "centre_peak_ending_frame": 347,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          },
+          "without_tyres": {
+            "step": {
+              "max_edge_px": 0.004853,
+              "edge": "bottom",
+              "ending_frame": 374,
+              "max_centre_distance_px": 0.002778,
+              "centre_peak_ending_frame": 375,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            },
+            "second_difference": {
+              "max_edge_px": 0.000878,
+              "edge": "bottom",
+              "ending_frame": 380,
+              "max_centre_distance_px": 0.000498,
+              "centre_peak_ending_frame": 380,
+              "edge_over_2_end_frames": [],
+              "centre_over_2_end_frames": []
+            }
+          }
+        }
+      }
+    },
+    "camera_transitions": [
+      {
+        "between": [
+          23,
+          24
+        ],
+        "from_camera": "Plan \u00b7 hook",
+        "to_camera": "Plan \u00b7 superclip",
+        "overall": {
+          "from_box": [
+            262.296099,
+            122.017402,
+            817.703901,
+            1658.129104
+          ],
+          "to_box": [
+            262.296099,
+            122.017009,
+            817.703901,
+            1658.126168
+          ],
+          "signed_edge_delta_px": [
+            0.0,
+            -0.000393,
+            0.0,
+            -0.002936
+          ],
+          "centre_distance_px": 0.001664
+        },
+        "shell": {
+          "from_box": [
+            341.35629,
+            131.339251,
+            738.64371,
+            1465.85007
+          ],
+          "to_box": [
+            341.35629,
+            131.338676,
+            738.64371,
+            1465.848203
+          ],
+          "signed_edge_delta_px": [
+            0.0,
+            -0.000574,
+            0.0,
+            -0.001867
+          ],
+          "centre_distance_px": 0.001221
+        },
+        "max_edge_over_2": false,
+        "median_assembly_anchor_step_px": 0.001,
+        "largest_anchor_step": {
+          "part": "FR11",
+          "pixels": 0.083
+        }
+      },
+      {
+        "between": [
+          47,
+          48
+        ],
+        "from_camera": "Plan \u00b7 superclip",
+        "to_camera": "Front \u00b7 actuation",
+        "overall": {
+          "from_box": [
+            251.384236,
+            91.825737,
+            828.615764,
+            1688.19955
+          ],
+          "to_box": [
+            53.81799,
+            591.892227,
+            1025.837569,
+            1194.756906
+          ],
+          "signed_edge_delta_px": [
+            -197.566246,
+            500.06649,
+            197.221804,
+            -493.442644
+          ],
+          "centre_distance_px": 3.316398
+        },
+        "shell": {
+          "from_box": [
+            333.550951,
+            101.506948,
+            746.449049,
+            1488.405964
+          ],
+          "to_box": [
+            217.505153,
+            640.412495,
+            845.846501,
+            1169.127284
+          ],
+          "signed_edge_delta_px": [
+            -116.045799,
+            538.905547,
+            99.397453,
+            -319.27868
+          ],
+          "centre_distance_px": 110.12848
+        },
+        "max_edge_over_2": true,
+        "median_assembly_anchor_step_px": 726.349476,
+        "largest_anchor_step": {
+          "part": "B20",
+          "pixels": 1099.283274
+        }
+      },
+      {
+        "between": [
+          59,
+          60
+        ],
+        "from_camera": "Front \u00b7 actuation",
+        "to_camera": "Front \u00b7 section track",
+        "overall": {
+          "from_box": [
+            53.818005,
+            587.631293,
+            1025.755758,
+            1197.698298
+          ],
+          "to_box": [
+            53.733457,
+            582.600027,
+            1025.758252,
+            1202.25984
+          ],
+          "signed_edge_delta_px": [
+            -0.084548,
+            -5.031267,
+            0.002494,
+            4.561542
+          ],
+          "centre_distance_px": 0.238419
+        },
+        "shell": {
+          "from_box": [
+            217.574578,
+            640.698534,
+            845.814492,
+            1172.045558
+          ],
+          "to_box": [
+            225.67942,
+            648.803923,
+            870.097065,
+            1176.090441
+          ],
+          "signed_edge_delta_px": [
+            8.104842,
+            8.105389,
+            24.282574,
+            4.044883
+          ],
+          "centre_distance_px": 17.295764
+        },
+        "max_edge_over_2": true,
+        "median_assembly_anchor_step_px": 11.154295,
+        "largest_anchor_step": {
+          "part": "B14",
+          "pixels": 53.2732
+        }
+      },
+      {
+        "between": [
+          119,
+          120
+        ],
+        "from_camera": "Front \u00b7 section track",
+        "to_camera": "Plan \u00b7 apex",
+        "overall": {
+          "from_box": [
+            12.273905,
+            588.496015,
+            1057.222757,
+            1184.527377
+          ],
+          "to_box": [
+            258.852995,
+            121.998691,
+            821.082626,
+            1657.990034
+          ],
+          "signed_edge_delta_px": [
+            246.57909,
+            -466.497324,
+            -236.140131,
+            473.462657
+          ],
+          "centre_distance_px": 6.274706
+        },
+        "shell": {
+          "from_box": [
+            195.82137,
+            663.090286,
+            945.511986,
+            1146.379349
+          ],
+          "to_box": [
+            342.87112,
+            131.311931,
+            740.139642,
+            1465.765702
+          ],
+          "signed_edge_delta_px": [
+            147.049749,
+            -531.778355,
+            -205.372344,
+            319.386353
+          ],
+          "centre_distance_px": 110.127072
+        },
+        "max_edge_over_2": true,
+        "median_assembly_anchor_step_px": 711.260038,
+        "largest_anchor_step": {
+          "part": "B20",
+          "pixels": 1089.655744
+        }
+      },
+      {
+        "between": [
+          179,
+          180
+        ],
+        "from_camera": "Plan \u00b7 apex",
+        "to_camera": "Rear \u00b7 power",
+        "overall": {
+          "from_box": [
+            258.421331,
+            122.022525,
+            821.497293,
+            1658.166991
+          ],
+          "to_box": [
+            51.473852,
+            629.599555,
+            1026.359863,
+            1152.018146
+          ],
+          "signed_edge_delta_px": [
+            -206.947478,
+            507.57703,
+            204.86257,
+            -506.148846
+          ],
+          "centre_distance_px": 1.263581
+        },
+        "shell": {
+          "from_box": [
+            343.680961,
+            131.34672,
+            740.925527,
+            1465.874163
+          ],
+          "to_box": [
+            347.413974,
+            661.719109,
+            867.794641,
+            1023.129626
+          ],
+          "signed_edge_delta_px": [
+            3.733012,
+            530.372389,
+            126.869114,
+            -442.744537
+          ],
+          "centre_distance_px": 78.637707
+        },
+        "max_edge_over_2": true,
+        "median_assembly_anchor_step_px": 392.704348,
+        "largest_anchor_step": {
+          "part": "B20",
+          "pixels": 842.721998
+        }
+      },
+      {
+        "between": [
+          251,
+          252
+        ],
+        "from_camera": "Rear \u00b7 power",
+        "to_camera": "Rear \u00b7 actuation",
+        "overall": {
+          "from_box": [
+            35.577692,
+            624.426776,
+            1036.266128,
+            1161.1899
+          ],
+          "to_box": [
+            53.803514,
+            633.487003,
+            1028.233231,
+            1151.014076
+          ],
+          "signed_edge_delta_px": [
+            18.225821,
+            9.060228,
+            -8.032896,
+            -10.175824
+          ],
+          "centre_distance_px": 5.126897
+        },
+        "shell": {
+          "from_box": [
+            339.87959,
+            656.772644,
+            873.597394,
+            1029.318296
+          ],
+          "to_box": [
+            223.098243,
+            654.545815,
+            710.847855,
+            1027.494932
+          ],
+          "signed_edge_delta_px": [
+            -116.781347,
+            -2.226828,
+            -162.749539,
+            -1.823364
+          ],
+          "centre_distance_px": 139.780113
+        },
+        "max_edge_over_2": true,
+        "median_assembly_anchor_step_px": 253.414664,
+        "largest_anchor_step": {
+          "part": "B17",
+          "pixels": 594.675635
+        }
+      },
+      {
+        "between": [
+          275,
+          276
+        ],
+        "from_camera": "Rear \u00b7 actuation",
+        "to_camera": "Plan \u00b7 exit",
+        "overall": {
+          "from_box": [
+            53.803471,
+            632.657825,
+            1028.233199,
+            1151.013701
+          ],
+          "to_box": [
+            249.799409,
+            87.463566,
+            830.200591,
+            1692.734458
+          ],
+          "signed_edge_delta_px": [
+            195.995938,
+            -545.194258,
+            -198.032608,
+            541.720757
+          ],
+          "centre_distance_px": 2.013283
+        },
+        "shell": {
+          "from_box": [
+            223.061546,
+            653.611547,
+            710.859821,
+            1026.426517
+          ],
+          "to_box": [
+            332.417313,
+            97.207346,
+            747.582687,
+            1491.78848
+          ],
+          "signed_edge_delta_px": [
+            109.355768,
+            -556.404201,
+            36.722866,
+            465.361963
+          ],
+          "centre_distance_px": 86.063431
+        },
+        "max_edge_over_2": true,
+        "median_assembly_anchor_step_px": 413.849308,
+        "largest_anchor_step": {
+          "part": "B20",
+          "pixels": 890.322849
+        }
+      },
+      {
+        "between": [
+          335,
+          336
+        ],
+        "from_camera": "Plan \u00b7 exit",
+        "to_camera": "Plan \u00b7 clean",
+        "overall": {
+          "from_box": [
+            262.286249,
+            121.9915,
+            817.713751,
+            1658.166627
+          ],
+          "to_box": [
+            262.296099,
+            122.018729,
+            817.703901,
+            1658.139028
+          ],
+          "signed_edge_delta_px": [
+            0.00985,
+            0.027229,
+            -0.00985,
+            -0.027599
+          ],
+          "centre_distance_px": 0.000185
+        },
+        "shell": {
+          "from_box": [
+            341.349244,
+            131.314311,
+            738.650756,
+            1465.877051
+          ],
+          "to_box": [
+            341.35629,
+            131.341192,
+            738.64371,
+            1465.856382
+          ],
+          "signed_edge_delta_px": [
+            0.007046,
+            0.026881,
+            -0.007046,
+            -0.020668
+          ],
+          "centre_distance_px": 0.003106
+        },
+        "max_edge_over_2": false,
+        "median_assembly_anchor_step_px": 0.020616,
+        "largest_anchor_step": {
+          "part": "FR11",
+          "pixels": 0.647049
+        }
+      }
+    ],
+    "frames_outside_portrait": [],
+    "range_of_all_car_edges_px": [
+      [
+        12.273905,
+        87.463566,
+        817.703901,
+        1151.01337
+      ],
+      [
+        262.296099,
+        633.501638,
+        1057.222757,
+        1692.734458
+      ]
+    ],
+    "incoming_tracker_box_methods": [
+      "stride_subsample_plus_axis_extrema"
+    ],
+    "primary_box_method": "all_mesh_vertices_rigid_convex_hulls",
+    "maximum_incoming_tracker_edge_error_px": {
+      "overall": 7.437722,
+      "shell": 2.581284
+    }
+  },
+  "seam": {
+    "wheel_phase": {
+      "fl": {
+        "unwrapped_turns": 537.0,
+        "integer_turns": 537,
+        "endpoint_error_degrees": -0.0,
+        "last_interval_degrees": 683.766352,
+        "nearest_10_spoke_residual_deg": -0.233648,
+        "rolling_radius_m": 0.34017270465219623
+      },
+      "fr": {
+        "unwrapped_turns": 539.0,
+        "integer_turns": 539,
+        "endpoint_error_degrees": -0.0,
+        "last_interval_degrees": 683.397536,
+        "nearest_10_spoke_residual_deg": -0.602464,
+        "rolling_radius_m": 0.340356289149079
+      },
+      "rl": {
+        "unwrapped_turns": 537.0,
+        "integer_turns": 537,
+        "endpoint_error_degrees": -0.0,
+        "last_interval_degrees": 683.816168,
+        "nearest_10_spoke_residual_deg": -0.183832,
+        "rolling_radius_m": 0.34014792282248973
+      },
+      "rr": {
+        "unwrapped_turns": 539.0,
+        "integer_turns": 539,
+        "endpoint_error_degrees": -0.0,
+        "last_interval_degrees": 683.602876,
+        "nearest_10_spoke_residual_deg": -0.397124,
+        "rolling_radius_m": 0.3402540529789924
+      }
+    },
+    "landmark_pairs": [
+      {
+        "frames": [
+          382,
+          383
+        ],
+        "forward_road_travel_m": 4.05011,
+        "landmarks": {
+          "nose": {
+            "from": [
+              540.0,
+              187.759284
+            ],
+            "to": [
+              540.0,
+              187.759398
+            ],
+            "step_xy_px": [
+              0.0,
+              0.000114
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ]
+          },
+          "rear flap": {
+            "from": [
+              540.0,
+              1650.333344
+            ],
+            "to": [
+              540.0,
+              1650.333832
+            ],
+            "step_xy_px": [
+              0.0,
+              0.000488
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ]
+          },
+          "wheel fl": {
+            "from": [
+              312.088853,
+              463.141233
+            ],
+            "to": [
+              312.088853,
+              430.645223
+            ],
+            "step_xy_px": [
+              0.0,
+              -32.49601
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -32.495284
+            ],
+            "model_residual_px": 0.000726,
+            "equivalent_spoke_projected_step_px": 1.870821,
+            "angular_step_degrees": 682.165945,
+            "wheel_travel_m": 4.05011
+          },
+          "wheel fr": {
+            "from": [
+              767.911147,
+              463.904548
+            ],
+            "to": [
+              767.911147,
+              430.876619
+            ],
+            "step_xy_px": [
+              0.0,
+              -33.02793
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -33.018394
+            ],
+            "model_residual_px": 0.009536,
+            "equivalent_spoke_projected_step_px": 2.252566,
+            "angular_step_degrees": 681.797992,
+            "wheel_travel_m": 4.05011
+          },
+          "wheel rl": {
+            "from": [
+              324.507078,
+              1456.499797
+            ],
+            "to": [
+              324.507078,
+              1424.077696
+            ],
+            "step_xy_px": [
+              0.0,
+              -32.422101
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -32.424681
+            ],
+            "model_residual_px": 0.00258,
+            "equivalent_spoke_projected_step_px": 1.819409,
+            "angular_step_degrees": 682.215645,
+            "wheel_travel_m": 4.05011
+          },
+          "wheel rr": {
+            "from": [
+              755.492922,
+              1456.932227
+            ],
+            "to": [
+              755.492922,
+              1424.211363
+            ],
+            "step_xy_px": [
+              0.0,
+              -32.720864
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -32.727066
+            ],
+            "model_residual_px": 0.006202,
+            "equivalent_spoke_projected_step_px": 2.039787,
+            "angular_step_degrees": 682.002852,
+            "wheel_travel_m": 4.05011
+          },
+          "strip -1": {
+            "from": [
+              95.870345,
+              -2687.73691
+            ],
+            "to": [
+              95.870345,
+              -1504.31998
+            ],
+            "step_xy_px": [
+              0.0,
+              1183.416929
+            ],
+            "endpoints_in_frame": [
+              false,
+              false
+            ],
+            "model_step_xy_px": [
+              0.0,
+              1183.417112
+            ],
+            "model_residual_px": 0.000182
+          },
+          "strip 1": {
+            "from": [
+              984.139461,
+              -2687.736832
+            ],
+            "to": [
+              984.139461,
+              -1504.319903
+            ],
+            "step_xy_px": [
+              0.0,
+              1183.416929
+            ],
+            "endpoints_in_frame": [
+              false,
+              false
+            ],
+            "model_step_xy_px": [
+              0.0,
+              1183.417112
+            ],
+            "model_residual_px": 0.000182
+          }
+        }
+      },
+      {
+        "frames": [
+          383,
+          384
+        ],
+        "forward_road_travel_m": 4.059612,
+        "landmarks": {
+          "nose": {
+            "from": [
+              540.0,
+              187.759398
+            ],
+            "to": [
+              540.0,
+              187.759419
+            ],
+            "step_xy_px": [
+              0.0,
+              2.1e-05
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ]
+          },
+          "rear flap": {
+            "from": [
+              540.0,
+              1650.333832
+            ],
+            "to": [
+              540.0,
+              1650.333901
+            ],
+            "step_xy_px": [
+              0.0,
+              7e-05
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ]
+          },
+          "wheel fl": {
+            "from": [
+              312.088853,
+              430.645223
+            ],
+            "to": [
+              312.088853,
+              418.837598
+            ],
+            "step_xy_px": [
+              0.0,
+              -11.807625
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -11.809834
+            ],
+            "model_residual_px": 0.002209,
+            "equivalent_spoke_projected_step_px": 0.146788,
+            "angular_step_degrees": 683.766352,
+            "wheel_travel_m": 4.059612
+          },
+          "wheel fr": {
+            "from": [
+              767.911147,
+              430.876619
+            ],
+            "to": [
+              767.911147,
+              418.837598
+            ],
+            "step_xy_px": [
+              0.0,
+              -12.039021
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -12.043207
+            ],
+            "model_residual_px": 0.004186,
+            "equivalent_spoke_projected_step_px": 0.380161,
+            "angular_step_degrees": 683.397536,
+            "wheel_travel_m": 4.059612
+          },
+          "wheel rl": {
+            "from": [
+              324.507078,
+              1424.077696
+            ],
+            "to": [
+              324.507078,
+              1412.296494
+            ],
+            "step_xy_px": [
+              0.0,
+              -11.781202
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -11.778468
+            ],
+            "model_residual_px": 0.002734,
+            "equivalent_spoke_projected_step_px": 0.115422,
+            "angular_step_degrees": 683.816168,
+            "wheel_travel_m": 4.059612
+          },
+          "wheel rr": {
+            "from": [
+              755.492922,
+              1424.211363
+            ],
+            "to": [
+              755.492922,
+              1412.296494
+            ],
+            "step_xy_px": [
+              0.0,
+              -11.914869
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -11.913024
+            ],
+            "model_residual_px": 0.001845,
+            "equivalent_spoke_projected_step_px": 0.249978,
+            "angular_step_degrees": 683.602876,
+            "wheel_travel_m": 4.059612
+          },
+          "strip -1": {
+            "from": [
+              95.870345,
+              -1504.31998
+            ],
+            "to": [
+              95.870345,
+              -318.129849
+            ],
+            "step_xy_px": [
+              0.0,
+              1186.190131
+            ],
+            "endpoints_in_frame": [
+              false,
+              false
+            ],
+            "model_step_xy_px": [
+              0.0,
+              1186.193487
+            ],
+            "model_residual_px": 0.003356
+          },
+          "strip 1": {
+            "from": [
+              984.139461,
+              -1504.319903
+            ],
+            "to": [
+              984.139461,
+              -318.129772
+            ],
+            "step_xy_px": [
+              0.0,
+              1186.190131
+            ],
+            "endpoints_in_frame": [
+              false,
+              false
+            ],
+            "model_step_xy_px": [
+              0.0,
+              1186.193487
+            ],
+            "model_residual_px": 0.003356
+          }
+        }
+      },
+      {
+        "frames": [
+          384,
+          0
+        ],
+        "forward_road_travel_m": 0.0,
+        "landmarks": {
+          "nose": {
+            "from": [
+              540.0,
+              187.759419
+            ],
+            "to": [
+              540.0,
+              187.759419
+            ],
+            "step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ]
+          },
+          "rear flap": {
+            "from": [
+              540.0,
+              1650.333901
+            ],
+            "to": [
+              540.0,
+              1650.333901
+            ],
+            "step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ]
+          },
+          "wheel fl": {
+            "from": [
+              312.088853,
+              418.837598
+            ],
+            "to": [
+              312.088853,
+              418.837598
+            ],
+            "step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "model_residual_px": 0.0,
+            "equivalent_spoke_projected_step_px": 0.0,
+            "angular_step_degrees": 0.0,
+            "wheel_travel_m": 0.0
+          },
+          "wheel fr": {
+            "from": [
+              767.911147,
+              418.837598
+            ],
+            "to": [
+              767.911147,
+              418.837598
+            ],
+            "step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "model_residual_px": 0.0,
+            "equivalent_spoke_projected_step_px": 0.0,
+            "angular_step_degrees": 0.0,
+            "wheel_travel_m": 0.0
+          },
+          "wheel rl": {
+            "from": [
+              324.507078,
+              1412.296494
+            ],
+            "to": [
+              324.507078,
+              1412.296494
+            ],
+            "step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "model_residual_px": 0.0,
+            "equivalent_spoke_projected_step_px": 0.0,
+            "angular_step_degrees": 0.0,
+            "wheel_travel_m": 0.0
+          },
+          "wheel rr": {
+            "from": [
+              755.492922,
+              1412.296494
+            ],
+            "to": [
+              755.492922,
+              1412.296494
+            ],
+            "step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "model_residual_px": 0.0,
+            "equivalent_spoke_projected_step_px": 0.0,
+            "angular_step_degrees": 0.0,
+            "wheel_travel_m": 0.0
+          },
+          "strip -1": {
+            "from": [
+              95.870345,
+              -318.129849
+            ],
+            "to": [
+              95.865442,
+              -318.131408
+            ],
+            "step_xy_px": [
+              -0.004903,
+              -0.001558
+            ],
+            "endpoints_in_frame": [
+              false,
+              false
+            ],
+            "model_step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "model_residual_px": 0.005145
+          },
+          "strip 1": {
+            "from": [
+              984.139461,
+              -318.129772
+            ],
+            "to": [
+              984.134558,
+              -318.131408
+            ],
+            "step_xy_px": [
+              -0.004903,
+              -0.001636
+            ],
+            "endpoints_in_frame": [
+              false,
+              false
+            ],
+            "model_step_xy_px": [
+              0.0,
+              0.0
+            ],
+            "model_residual_px": 0.005169
+          }
+        }
+      },
+      {
+        "frames": [
+          383,
+          0
+        ],
+        "forward_road_travel_m": 4.059612,
+        "landmarks": {
+          "nose": {
+            "from": [
+              540.0,
+              187.759398
+            ],
+            "to": [
+              540.0,
+              187.759419
+            ],
+            "step_xy_px": [
+              0.0,
+              2.1e-05
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ]
+          },
+          "rear flap": {
+            "from": [
+              540.0,
+              1650.333832
+            ],
+            "to": [
+              540.0,
+              1650.333901
+            ],
+            "step_xy_px": [
+              0.0,
+              7e-05
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ]
+          },
+          "wheel fl": {
+            "from": [
+              312.088853,
+              430.645223
+            ],
+            "to": [
+              312.088853,
+              418.837598
+            ],
+            "step_xy_px": [
+              0.0,
+              -11.807625
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -11.809834
+            ],
+            "model_residual_px": 0.002209,
+            "equivalent_spoke_projected_step_px": 0.146788,
+            "angular_step_degrees": 683.766352,
+            "wheel_travel_m": 4.059612
+          },
+          "wheel fr": {
+            "from": [
+              767.911147,
+              430.876619
+            ],
+            "to": [
+              767.911147,
+              418.837598
+            ],
+            "step_xy_px": [
+              0.0,
+              -12.039021
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -12.043207
+            ],
+            "model_residual_px": 0.004186,
+            "equivalent_spoke_projected_step_px": 0.380161,
+            "angular_step_degrees": 683.397536,
+            "wheel_travel_m": 4.059612
+          },
+          "wheel rl": {
+            "from": [
+              324.507078,
+              1424.077696
+            ],
+            "to": [
+              324.507078,
+              1412.296494
+            ],
+            "step_xy_px": [
+              0.0,
+              -11.781202
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -11.778468
+            ],
+            "model_residual_px": 0.002734,
+            "equivalent_spoke_projected_step_px": 0.115422,
+            "angular_step_degrees": 683.816168,
+            "wheel_travel_m": 4.059612
+          },
+          "wheel rr": {
+            "from": [
+              755.492922,
+              1424.211363
+            ],
+            "to": [
+              755.492922,
+              1412.296494
+            ],
+            "step_xy_px": [
+              0.0,
+              -11.914869
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              -11.913024
+            ],
+            "model_residual_px": 0.001845,
+            "equivalent_spoke_projected_step_px": 0.249978,
+            "angular_step_degrees": 683.602876,
+            "wheel_travel_m": 4.059612
+          },
+          "strip -1": {
+            "from": [
+              95.870345,
+              -1504.31998
+            ],
+            "to": [
+              95.865442,
+              -318.131408
+            ],
+            "step_xy_px": [
+              -0.004903,
+              1186.188573
+            ],
+            "endpoints_in_frame": [
+              false,
+              false
+            ],
+            "model_step_xy_px": [
+              0.0,
+              1186.193487
+            ],
+            "model_residual_px": 0.006942
+          },
+          "strip 1": {
+            "from": [
+              984.139461,
+              -1504.319903
+            ],
+            "to": [
+              984.134558,
+              -318.131408
+            ],
+            "step_xy_px": [
+              -0.004903,
+              1186.188495
+            ],
+            "endpoints_in_frame": [
+              false,
+              false
+            ],
+            "model_step_xy_px": [
+              0.0,
+              1186.193487
+            ],
+            "model_residual_px": 0.006997
+          }
+        }
+      },
+      {
+        "frames": [
+          0,
+          1
+        ],
+        "forward_road_travel_m": 4.068963,
+        "landmarks": {
+          "nose": {
+            "from": [
+              540.0,
+              187.759419
+            ],
+            "to": [
+              540.0,
+              187.759326
+            ],
+            "step_xy_px": [
+              0.0,
+              -9.2e-05
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ]
+          },
+          "rear flap": {
+            "from": [
+              540.0,
+              1650.333901
+            ],
+            "to": [
+              540.0,
+              1650.333553
+            ],
+            "step_xy_px": [
+              0.0,
+              -0.000348
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ]
+          },
+          "wheel fl": {
+            "from": [
+              312.088853,
+              418.837598
+            ],
+            "to": [
+              312.088853,
+              429.673887
+            ],
+            "step_xy_px": [
+              0.0,
+              10.836289
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              10.836296
+            ],
+            "model_residual_px": 7e-06,
+            "equivalent_spoke_projected_step_px": 0.016735,
+            "angular_step_degrees": 685.34139,
+            "wheel_travel_m": 4.068963
+          },
+          "wheel fr": {
+            "from": [
+              767.911147,
+              418.837598
+            ],
+            "to": [
+              767.911147,
+              429.898989
+            ],
+            "step_xy_px": [
+              0.0,
+              11.061392
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              11.061406
+            ],
+            "model_residual_px": 1.4e-05,
+            "equivalent_spoke_projected_step_px": 0.008782,
+            "angular_step_degrees": 684.971724,
+            "wheel_travel_m": 4.068963
+          },
+          "wheel rl": {
+            "from": [
+              324.507078,
+              1412.296494
+            ],
+            "to": [
+              324.507078,
+              1423.102531
+            ],
+            "step_xy_px": [
+              0.0,
+              10.806037
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              10.80605
+            ],
+            "model_residual_px": 1.3e-05,
+            "equivalent_spoke_projected_step_px": 0.018004,
+            "angular_step_degrees": 685.391321,
+            "wheel_travel_m": 4.068963
+          },
+          "wheel rr": {
+            "from": [
+              755.492922,
+              1412.296494
+            ],
+            "to": [
+              755.492922,
+              1423.232314
+            ],
+            "step_xy_px": [
+              0.0,
+              10.93582
+            ],
+            "endpoints_in_frame": [
+              true,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              10.935817
+            ],
+            "model_residual_px": 3e-06,
+            "equivalent_spoke_projected_step_px": 0.012897,
+            "angular_step_degrees": 685.177538,
+            "wheel_travel_m": 4.068963
+          },
+          "strip -1": {
+            "from": [
+              95.865442,
+              -318.131408
+            ],
+            "to": [
+              95.865442,
+              870.794445
+            ],
+            "step_xy_px": [
+              0.0,
+              1188.925853
+            ],
+            "endpoints_in_frame": [
+              false,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              1188.925853
+            ],
+            "model_residual_px": 0.0
+          },
+          "strip 1": {
+            "from": [
+              984.134558,
+              -318.131408
+            ],
+            "to": [
+              984.134558,
+              870.794445
+            ],
+            "step_xy_px": [
+              0.0,
+              1188.925853
+            ],
+            "endpoints_in_frame": [
+              false,
+              true
+            ],
+            "model_step_xy_px": [
+              0.0,
+              1188.925853
+            ],
+            "model_residual_px": 0.0
+          }
+        }
+      }
+    ],
+    "plan_scale_px_per_m": 292.193788,
+    "method": "The same physical spoke uses radius 0.209 m. Steering and unwrapped spin predict its orthographic chord. A second calculation matches the nearest of ten identical spokes. The straight road-mark displacement uses independent integrated road travel and the known 3.04 m mark separation.",
+    "strip_visibility": "The selected pair is outside the picture at frames 382, 383, 384 and 0. Their numerical projections test continuity; those four frames cannot support a pixel match for these particular marks."
+  },
+  "scene_and_scenario": {
+    "registered_part_count": 90,
+    "constant_part_sets": true,
+    "energy_path_ids": [
+      "B32",
+      "B33",
+      "B34",
+      "B35",
+      "B36",
+      "B37",
+      "B40",
+      "B41",
+      "B42",
+      "B43",
+      "B44",
+      "RL05",
+      "RL09",
+      "RL11",
+      "RR05",
+      "RR09",
+      "RR11"
+    ],
+    "unexpected_path_flags": [],
+    "max_abs_field_front_axle": 0.0,
+    "all_part_frames_max_abs_field_error": 0.0,
+    "simulation_frames": 384,
+    "film_fps": 30,
+    "simulated_duration_s": 18.195865207840853,
+    "physical_seconds_per_film_second": 1.4215519693625625,
+    "flap_strokes": {
+      "48_front_flap_deg": {
+        "first_moving_interval": [
+          48,
+          49
+        ],
+        "target_frame": 55,
+        "travel_interval_film_frames": 7,
+        "simulated_seconds": 0.331695
+      },
+      "48_rear_flap_deg": {
+        "first_moving_interval": [
+          49,
+          50
+        ],
+        "target_frame": 56,
+        "travel_interval_film_frames": 7,
+        "simulated_seconds": 0.331695
+      },
+      "252_front_flap_deg": {
+        "first_moving_interval": [
+          252,
+          253
+        ],
+        "target_frame": 259,
+        "travel_interval_film_frames": 7,
+        "simulated_seconds": 0.331695
+      },
+      "252_rear_flap_deg": {
+        "first_moving_interval": [
+          253,
+          254
+        ],
+        "target_frame": 260,
+        "travel_interval_film_frames": 7,
+        "simulated_seconds": 0.331695
+      }
+    },
+    "first_brake_frame": 48,
+    "apex_frame": 150,
+    "superclip_full_throttle_recovery_frames": [
+      [
+        24,
+        47
+      ]
+    ],
+    "checkpoints": {
+      "0": {
+        "mode": "Straight",
+        "throttle": 1.0,
+        "brake": 0.0,
+        "ers_kw": 256.10037343255385,
+        "speed_kph": 308.77992531348923,
+        "front_flap_deg": 4.0,
+        "rear_flap_deg": 7.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      },
+      "24": {
+        "mode": "Straight",
+        "throttle": 1.0,
+        "brake": 0.0,
+        "ers_kw": -26.400000000000002,
+        "speed_kph": 319.051631002783,
+        "front_flap_deg": 4.0,
+        "rear_flap_deg": 7.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      },
+      "40": {
+        "mode": "Straight",
+        "throttle": 1.0,
+        "brake": 0.0,
+        "ers_kw": -330.0,
+        "speed_kph": 308.11048388373393,
+        "front_flap_deg": 4.0,
+        "rear_flap_deg": 7.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      },
+      "48": {
+        "mode": "Corner",
+        "throttle": 0.0,
+        "brake": 0.024627116982704037,
+        "ers_kw": -35.00607556424615,
+        "speed_kph": 302.66201870840405,
+        "front_flap_deg": 4.0,
+        "rear_flap_deg": 7.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      },
+      "55": {
+        "mode": "Corner",
+        "throttle": 0.0,
+        "brake": 0.547269266282312,
+        "ers_kw": -350.0,
+        "speed_kph": 271.3869432416293,
+        "front_flap_deg": 22.0,
+        "rear_flap_deg": 29.67055393586006,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      },
+      "56": {
+        "mode": "Corner",
+        "throttle": 0.0,
+        "brake": 0.547269266282312,
+        "ers_kw": -350.0,
+        "speed_kph": 265.79974459454354,
+        "front_flap_deg": 22.0,
+        "rear_flap_deg": 31.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      },
+      "78": {
+        "mode": "Corner",
+        "throttle": 0.0,
+        "brake": 0.37568721325241106,
+        "ers_kw": -210.28956508026252,
+        "speed_kph": 179.1226115703554,
+        "front_flap_deg": 22.0,
+        "rear_flap_deg": 31.0,
+        "shell_lift_m": 0.062,
+        "steer_center_deg": 0.2908904153886207
+      },
+      "90": {
+        "mode": "Corner",
+        "throttle": 0.0,
+        "brake": 0.2328269561133613,
+        "ers_kw": -106.20285674504689,
+        "speed_kph": 155.47115295060013,
+        "front_flap_deg": 22.0,
+        "rear_flap_deg": 31.0,
+        "shell_lift_m": 0.062,
+        "steer_center_deg": 0.8714838823707871
+      },
+      "119": {
+        "mode": "Corner",
+        "throttle": 0.0,
+        "brake": 0.01154053596761325,
+        "ers_kw": -4.373365346461306,
+        "speed_kph": 133.10224771409767,
+        "front_flap_deg": 22.0,
+        "rear_flap_deg": 31.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 2.3476343502292822
+      },
+      "150": {
+        "mode": "Corner",
+        "throttle": 0.10015913906249921,
+        "brake": 0.0,
+        "ers_kw": 0.0,
+        "speed_kph": 125.99999999999964,
+        "front_flap_deg": 22.0,
+        "rear_flap_deg": 31.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 3.10216047243242
+      },
+      "204": {
+        "mode": "Corner",
+        "throttle": 1.0,
+        "brake": 0.0,
+        "ers_kw": 140.81308516895078,
+        "speed_kph": 187.43052656302578,
+        "front_flap_deg": 22.0,
+        "rear_flap_deg": 31.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 1.695435206009148
+      },
+      "210": {
+        "mode": "Corner",
+        "throttle": 1.0,
+        "brake": 0.0,
+        "ers_kw": 140.81308516895078,
+        "speed_kph": 196.6104559776418,
+        "front_flap_deg": 22.0,
+        "rear_flap_deg": 31.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 1.3891989861885428
+      },
+      "252": {
+        "mode": "Straight",
+        "throttle": 1.0,
+        "brake": 0.0,
+        "ers_kw": 64.69790399654497,
+        "speed_kph": 236.89612979110973,
+        "front_flap_deg": 22.0,
+        "rear_flap_deg": 31.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      },
+      "259": {
+        "mode": "Straight",
+        "throttle": 1.0,
+        "brake": 0.0,
+        "ers_kw": 64.69790399654497,
+        "speed_kph": 242.146905320188,
+        "front_flap_deg": 4.0,
+        "rear_flap_deg": 8.32944606413994,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      },
+      "260": {
+        "mode": "Straight",
+        "throttle": 1.0,
+        "brake": 0.0,
+        "ers_kw": 64.69790399654497,
+        "speed_kph": 243.02816702106512,
+        "front_flap_deg": 4.0,
+        "rear_flap_deg": 7.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      },
+      "335": {
+        "mode": "Straight",
+        "throttle": 1.0,
+        "brake": 0.0,
+        "ers_kw": 26.347234271927864,
+        "speed_kph": 287.56440343559353,
+        "front_flap_deg": 4.0,
+        "rear_flap_deg": 7.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      },
+      "383": {
+        "mode": "Straight",
+        "throttle": 1.0,
+        "brake": 0.0,
+        "ers_kw": 258.7916159861798,
+        "speed_kph": 308.06295977952726,
+        "front_flap_deg": 4.0,
+        "rear_flap_deg": 7.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      },
+      "384": {
+        "mode": "Straight",
+        "throttle": 1.0,
+        "brake": 0.0,
+        "ers_kw": 256.1003734325591,
+        "speed_kph": 308.7799253134882,
+        "front_flap_deg": 4.0,
+        "rear_flap_deg": 7.0,
+        "shell_lift_m": 0.0,
+        "steer_center_deg": 0.0
+      }
+    },
+    "nominal": {
+      "wheelbase_m": 3.4,
+      "width_m": 1.9,
+      "length_m": 5.255,
+      "extents_m": {
+        "min_xyz": [
+          -0.95,
+          -2.33,
+          0.0
+        ],
+        "max_xyz": [
+          0.95,
+          2.925,
+          1.04
+        ]
+      }
+    },
+    "four_relative_suspension_deflection_ranges_m": {
+      "fl": [
+        -0.008526,
+        0.016578
+      ],
+      "fr": [
+        0.00611,
+        0.016578
+      ],
+      "rl": [
+        -0.00579,
+        0.01291
+      ],
+      "rr": [
+        0.00596,
+        0.018655
+      ]
+    },
+    "saved_scene": {
+      "objects": 397,
+      "material_graph": {
+        "shared_group": "ModeSwitch",
+        "materials_using_group": [
+          "brake",
+          "brake_rear",
+          "cable",
+          "carbon",
+          "carbon_edge",
+          "cloth",
+          "dark",
+          "exhaust",
+          "foam",
+          "helmet",
+          "lens",
+          "metal",
+          "radiator",
+          "rubber",
+          "satin",
+          "titanium",
+          "visor"
+        ],
+        "materials_without_group": [],
+        "energy_factor": [
+          "MULTIPLY",
+          {
+            "group_input": "Field mask"
+          },
+          [
+            "MULTIPLY",
+            {
+              "object_attribute": "onpath",
+              "type": "OBJECT"
+            },
+            [
+              "GREATER_THAN",
+              [
+                "ABSOLUTE",
+                {
+                  "object_attribute": "field_v",
+                  "type": "OBJECT"
+                }
+              ],
+              0.05999999865889549
+            ]
+          ]
+        ],
+        "rubber_field_input": [
+          "LESS_THAN",
+          [
+            "ABSOLUTE",
+            [
+              "SUBTRACT",
+              [
+                "ABSOLUTE",
+                {
+                  "node": "ShaderNodeSeparateXYZ",
+                  "label": ""
+                }
+              ],
+              0.9150000214576721
+            ]
+          ],
+          0.009999999776482582
+        ],
+        "front_disc_emission_strength": [
+          "MULTIPLY",
+          4.0,
+          [
+            "EXPONENT",
+            [
+              "MULTIPLY",
+              22135.0,
+              [
+                "SUBTRACT",
+                0.0008333333535119891,
+                [
+                  "DIVIDE",
+                  1.0,
+                  [
+                    "ADD",
+                    {
+                      "object_attribute": "disc_c",
+                      "type": "OBJECT"
+                    },
+                    273.1499938964844
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "front_disc_emission_color": {
+          "node": "ShaderNodeBlackbody",
+          "label": ""
+        },
+        "color_ramps": [
+          [
+            [
+              0.0,
+              [
+                0.8069522380828857,
+                0.9215818643569946,
+                1.0,
+                1.0
+              ]
+            ],
+            [
+              0.17000000178813934,
+              [
+                0.2746773064136505,
+                0.6307571530342102,
+                1.0,
+                1.0
+              ]
+            ],
+            [
+              0.33500000834465027,
+              [
+                0.012983032502233982,
+                0.07818742096424103,
+                0.68668532371521,
+                1.0
+              ]
+            ],
+            [
+              0.44999998807907104,
+              [
+                0.0033465358428657055,
+                0.00802319310605526,
+                0.05126945674419403,
+                1.0
+              ]
+            ],
+            [
+              0.4699999988079071,
+              [
+                0.0030352699104696512,
+                0.0030352699104696512,
+                0.0036765073891729116,
+                1.0
+              ]
+            ],
+            [
+              0.5299999713897705,
+              [
+                0.0030352699104696512,
+                0.0030352699104696512,
+                0.0036765073891729116,
+                1.0
+              ]
+            ],
+            [
+              0.550000011920929,
+              [
+                0.0423114113509655,
+                0.01032982300966978,
+                0.0043914420530200005,
+                1.0
+              ]
+            ],
+            [
+              0.6650000214576721,
+              [
+                0.5394794940948486,
+                0.09084171056747437,
+                0.011612244881689548,
+                1.0
+              ]
+            ],
+            [
+              0.8299999833106995,
+              [
+                1.0,
+                0.2541520893573761,
+                0.013702083379030228,
+                1.0
+              ]
+            ],
+            [
+              1.0,
+              [
+                1.0,
+                0.8796223998069763,
+                0.715693473815918,
+                1.0
+              ]
+            ]
+          ]
+        ]
+      },
+      "render_settings": {
+        "engine": "CYCLES",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "fps": 30,
+        "fps_base": 1.0,
+        "range": [
+          0,
+          383
+        ],
+        "motion_blur": true,
+        "shutter": 0.5,
+        "image_format": "PNG",
+        "bit_depth": "16",
+        "samples": 128,
+        "adaptive_threshold": 0.029999999329447746,
+        "bounce_limit": 8,
+        "transparent_bounces": 64,
+        "denoiser": "OPTIX",
+        "animated_seed": false,
+        "seed": 1624,
+        "view_transform": "Khronos PBR Neutral",
+        "exposure": -1.0
+      },
+      "timeline_camera_bindings": [
+        [
+          0,
+          "Plan \u00b7 hook"
+        ],
+        [
+          24,
+          "Plan \u00b7 superclip"
+        ],
+        [
+          48,
+          "Front \u00b7 actuation"
+        ],
+        [
+          60,
+          "Front \u00b7 section track"
+        ],
+        [
+          120,
+          "Plan \u00b7 apex"
+        ],
+        [
+          180,
+          "Rear \u00b7 power"
+        ],
+        [
+          252,
+          "Rear \u00b7 actuation"
+        ],
+        [
+          276,
+          "Plan \u00b7 exit"
+        ],
+        [
+          336,
+          "Plan \u00b7 clean"
+        ]
+      ],
+      "positive_path_front_objects": [],
+      "rear_hub_exceptions": [
+        "RL Forged upright with open bearing and steering lug",
+        "RL Kingpin pivots",
+        "RR Forged upright with open bearing and steering lug",
+        "RR Kingpin pivots"
+      ],
+      "moving_shell_ids": [
+        "B04",
+        "B06",
+        "B07",
+        "B08"
+      ],
+      "friction_blackbody_assigned_to_parts": [
+        "FL07",
+        "FR07"
+      ],
+      "mesh_modifier_count": 0,
+      "max_absolute_pose_error_vs_simulation": {
+        "wheel_fl_rad": 0.000121,
+        "wheel_fr_rad": 0.000121,
+        "wheel_rl_rad": 0.000122,
+        "wheel_rr_rad": 0.000122,
+        "steer_fl_rad": 0.0,
+        "steer_fr_rad": 0.0,
+        "steer_rl_rad": 0.0,
+        "steer_rr_rad": 0.0,
+        "flap_fl_rad": 0.0,
+        "flap_fr_rad": 0.0,
+        "flap_rear_rad": 0.0,
+        "chassis_pitch_rad": 0.0,
+        "chassis_roll_rad": 0.0,
+        "chassis_heave_m": 0.0,
+        "pass": 0.0,
+        "laser_y_m": 0.0,
+        "laser_alpha": 0.0,
+        "brake_temp_c": 3.1e-05
+      }
+    }
+  },
+  "renders_logged_at_audit": {
+    "contact": [
+      [
+        20,
+        20,
+        0.08
+      ]
+    ],
+    "lookdev": [
+      [
+        50,
+        128,
+        0.03
+      ]
+    ]
+  },
+  "renders_tuple_format": [
+    "resolution_percent",
+    "sample_limit",
+    "adaptive_threshold"
+  ],
+  "scope": [
+    "All boxes describe projection of the geometry. The final cut silhouette, apparent wheel blur, section transparency, motion-blur shutter samples, temporal noise, strobing, and compression require rendered-image review.",
+    "Each carrier keeps its static hub position. The sprung chassis supplies the relative wheel travel through heave, pitch and roll. The spherical rod ends and wishbones have no independent dynamic joint solves.",
+    "The displayed simulation is an assumed sector. The nominal packaging, radii and operating curve are project inputs."
+  ],
+  "max_track_sim_error": 0.0,
+  "exact_tracker_publication": {
+    "method": "all_mesh_vertices_rigid_convex_hulls",
+    "assemblies": 90,
+    "frames": 385,
+    "updated_boxes": 34650,
+    "input_sha256": "b63bfdd7c8bd6c86791207e29de56e04b1494fa752d7f185487886ee7a5bac4a",
+    "output_sha256": "bc7d74106c9838e9d32b435c7c83395fe05043de7e9a70cc22917a7795c7a6f7",
+    "retained_anchor_max_coordinate_error_px": 0.0005
+  }
+}

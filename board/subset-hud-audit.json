@@ -1,0 +1,7357 @@
+{
+  "frame_size": [
+    1080,
+    1920
+  ],
+  "safe_box": [
+    54,
+    250,
+    1026,
+    1500
+  ],
+  "source_table_sha256": "7a64460b09608ba1062f20d2d143a375763b905fb16f7e21ad5847bf9568367a",
+  "frames": {
+    "0": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  00.00 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 0.0,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "speed_kph",
+          "text": "309 km/h",
+          "box": [
+            68.0,
+            1386.0,
+            204.0,
+            1412.0
+          ],
+          "column": "speed_kph",
+          "value": 308.77992531348923,
+          "format": ".0f",
+          "unit": " km/h",
+          "prefix": ""
+        }
+      ],
+      "graphics": [
+        {
+          "name": "fictional_circuit",
+          "box": [
+            68.0,
+            1273.0,
+            284.0,
+            1307.41
+          ]
+        },
+        {
+          "name": "track_position",
+          "box": [
+            145.32,
+            1301.49,
+            153.32,
+            1309.49
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "24": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.14 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.13724157549005,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -26 kW",
+          "box": [
+            68.0,
+            1230.0,
+            289.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -26.400000000000002,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            289.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "25": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.18 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.1846266411354687,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -184 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -184.05263174637545,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            299.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "40": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.90 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.89540262581675,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            449.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            309.75,
+            1383.83,
+            332.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            328.5,
+            1383.83,
+            351.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            347.25,
+            1383.83,
+            370.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            366.0,
+            1383.83,
+            388.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "48": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  02.27 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 2.2744831509801,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "CORNER MODE",
+          "box": [
+            68.0,
+            1158.0,
+            258.0,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Corner"
+        },
+        {
+          "name": "front_flap_deg",
+          "text": "FRONT  4.0°",
+          "box": [
+            68.0,
+            1384.0,
+            227.5,
+            1402.0
+          ],
+          "column": "front_flap_deg",
+          "value": 4.0,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "FRONT  "
+        },
+        {
+          "name": "rear_flap_deg",
+          "text": "REAR  7.0°",
+          "box": [
+            344.0,
+            1384.0,
+            489.0,
+            1402.0
+          ],
+          "column": "rear_flap_deg",
+          "value": 7.0,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "REAR  "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "mode_flip_underline",
+          "box": [
+            66.0,
+            1195.5,
+            260.0,
+            1199.5
+          ]
+        },
+        {
+          "name": "FRONT_angle_rail",
+          "box": [
+            67.0,
+            1443.0,
+            289.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "FRONT_angle_tick",
+          "box": [
+            67.0,
+            1434.0,
+            69.0,
+            1454.0
+          ]
+        },
+        {
+          "name": "FRONT_hinge_reference",
+          "box": [
+            813.96,
+            1103.88,
+            843.96,
+            1105.88
+          ]
+        },
+        {
+          "name": "FRONT_hinge_angle",
+          "box": [
+            813.96,
+            1101.93,
+            843.89,
+            1105.88
+          ],
+          "column": "front_flap_deg",
+          "value": 4.0
+        },
+        {
+          "name": "REAR_angle_rail",
+          "box": [
+            343.0,
+            1443.0,
+            565.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "REAR_angle_tick",
+          "box": [
+            343.0,
+            1434.0,
+            345.0,
+            1454.0
+          ]
+        },
+        {
+          "name": "REAR_hinge_reference",
+          "box": [
+            256.45,
+            609.17,
+            286.45,
+            611.17
+          ]
+        },
+        {
+          "name": "REAR_hinge_angle",
+          "box": [
+            256.45,
+            605.76,
+            286.24,
+            611.17
+          ],
+          "column": "rear_flap_deg",
+          "value": 7.0
+        }
+      ],
+      "composited": true
+    },
+    "90": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  04.26 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 4.264655908087687,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "part_name",
+          "text": "ENERGY STORE",
+          "box": [
+            636.0,
+            1016.0,
+            796.5,
+            1039.0
+          ],
+          "part_id": "B32",
+          "anchor": [
+            466.921,
+            868.119
+          ],
+          "part_box": [
+            323.544684,
+            838.803218,
+            479.944255,
+            916.704801
+          ],
+          "plane_y_m": -0.07626388287020536,
+          "part_y_m": -0.27274677040933676,
+          "anchor_y_m": -0.0759
+        }
+      ],
+      "graphics": [
+        {
+          "name": "part_leader",
+          "box": [
+            464.92,
+            866.12,
+            628.0,
+            1029.5
+          ],
+          "part_id": "B32",
+          "anchor": [
+            466.921,
+            868.119
+          ],
+          "plane_y_m": -0.07626388287020536,
+          "part_y_m": -0.27274677040933676,
+          "anchor_y_m": -0.0759
+        },
+        {
+          "name": "attachment",
+          "box": [
+            463.92,
+            865.12,
+            469.92,
+            871.12
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "150": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  07.11 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 7.1077598468128125,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "speed_kph",
+          "text": "126 km/h",
+          "box": [
+            68.0,
+            1328.0,
+            204.0,
+            1354.0
+          ],
+          "column": "speed_kph",
+          "value": 125.99999999999964,
+          "format": ".0f",
+          "unit": " km/h",
+          "prefix": ""
+        },
+        {
+          "name": "ay_g",
+          "text": "LAT   +1.99 g",
+          "box": [
+            68.0,
+            1385.0,
+            256.5,
+            1407.0
+          ],
+          "column": "ay_g",
+          "value": 1.9911445324203088,
+          "format": "+.2f",
+          "unit": " g",
+          "prefix": "LAT   "
+        },
+        {
+          "name": "steer_center_deg",
+          "text": "STEER +3.1°",
+          "box": [
+            68.0,
+            1434.0,
+            227.5,
+            1452.0
+          ],
+          "column": "steer_center_deg",
+          "value": 3.10216047243242,
+          "format": "+.1f",
+          "unit": "°",
+          "prefix": "STEER "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "steering_arc",
+          "box": [
+            427.44,
+            1366.0,
+            566.56,
+            1401.44
+          ]
+        },
+        {
+          "name": "steering_pointer",
+          "box": [
+            436.19,
+            1389.82,
+            498.0,
+            1455.0
+          ],
+          "column": "steer_wheel_deg",
+          "value": 43.43024661405388,
+          "road_angle_deg": 3.10216047243242
+        }
+      ],
+      "composited": true
+    },
+    "210": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  09.95 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 9.950863785537937,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "power_direction",
+          "text": "DEPLOY",
+          "box": [
+            68.0,
+            1324.0,
+            172.0,
+            1352.5
+          ]
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  +141 kW",
+          "box": [
+            68.0,
+            1390.0,
+            306.0,
+            1411.0
+          ],
+          "column": "ers_kw",
+          "value": 140.81308516895078,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "rear_power_arrow",
+          "box": [
+            412.37,
+            957.45,
+            427.21,
+            970.02
+          ],
+          "path": "l",
+          "column": "ers_kw",
+          "value": 140.81308516895078
+        },
+        {
+          "name": "rear_power_arrow",
+          "box": [
+            581.03,
+            892.9,
+            595.89,
+            905.38
+          ],
+          "path": "l",
+          "column": "ers_kw",
+          "value": 140.81308516895078
+        }
+      ],
+      "composited": true
+    },
+    "252": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  11.94 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 11.941036542645524,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "STRAIGHT MODE",
+          "box": [
+            68.0,
+            1288.0,
+            280.5,
+            1316.5
+          ],
+          "column": "mode",
+          "value": "Straight"
+        },
+        {
+          "name": "front_flap_deg",
+          "text": "FRONT  22.0°",
+          "box": [
+            68.0,
+            1384.0,
+            242.0,
+            1402.0
+          ],
+          "column": "front_flap_deg",
+          "value": 22.0,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "FRONT  "
+        },
+        {
+          "name": "rear_flap_deg",
+          "text": "REAR  31.0°",
+          "box": [
+            344.0,
+            1384.0,
+            503.5,
+            1402.0
+          ],
+          "column": "rear_flap_deg",
+          "value": 31.0,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "REAR  "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "mode_flip_underline",
+          "box": [
+            66.0,
+            1325.5,
+            282.5,
+            1329.5
+          ]
+        },
+        {
+          "name": "FRONT_angle_rail",
+          "box": [
+            67.0,
+            1443.0,
+            289.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "FRONT_angle_tick",
+          "box": [
+            287.0,
+            1434.0,
+            289.0,
+            1454.0
+          ]
+        },
+        {
+          "name": "REAR_angle_rail",
+          "box": [
+            343.0,
+            1443.0,
+            565.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "REAR_angle_tick",
+          "box": [
+            563.0,
+            1434.0,
+            565.0,
+            1454.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "26": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.23 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.2320117067808876,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            309.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "27": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.28 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.2793967724263062,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            319.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "28": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.33 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.326781838071725,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            329.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "29": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.37 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.3741669037171436,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            339.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "30": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.42 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.4215519693625625,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            349.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "31": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.47 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.4689370350079813,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            359.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "32": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.52 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.5163221006534,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            369.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "33": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.56 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.5637071662988187,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            379.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "34": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.61 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.6110922319442373,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            389.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "35": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.66 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.6584772975896562,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            399.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "36": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.71 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.705862363235075,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            409.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "37": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.75 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.7532474288804936,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            419.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            309.75,
+            1383.83,
+            332.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "38": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.80 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.8006324945259125,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            429.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            309.75,
+            1383.83,
+            332.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            328.5,
+            1383.83,
+            351.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "39": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.85 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.8480175601713313,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            439.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            309.75,
+            1383.83,
+            332.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            328.5,
+            1383.83,
+            351.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            347.25,
+            1383.83,
+            370.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "41": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.94 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.9427876914621687,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            459.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            309.75,
+            1383.83,
+            332.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            328.5,
+            1383.83,
+            351.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            347.25,
+            1383.83,
+            370.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            366.0,
+            1383.83,
+            388.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            384.75,
+            1383.83,
+            407.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "42": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  01.99 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 1.9901727571075873,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "STRAIGHT MODE",
+          "box": [
+            68.0,
+            1158.0,
+            280.5,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Straight"
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            469.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            309.75,
+            1383.83,
+            332.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            328.5,
+            1383.83,
+            351.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            347.25,
+            1383.83,
+            370.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            366.0,
+            1383.83,
+            388.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            384.75,
+            1383.83,
+            407.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            403.5,
+            1383.83,
+            426.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "43": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  02.04 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 2.0375578227530062,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "STRAIGHT MODE",
+          "box": [
+            68.0,
+            1158.0,
+            280.5,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Straight"
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            479.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            309.75,
+            1383.83,
+            332.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            328.5,
+            1383.83,
+            351.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            347.25,
+            1383.83,
+            370.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            366.0,
+            1383.83,
+            388.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            384.75,
+            1383.83,
+            407.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            403.5,
+            1383.83,
+            426.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            422.25,
+            1383.83,
+            445.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "44": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  02.08 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 2.084942888398425,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "STRAIGHT MODE",
+          "box": [
+            68.0,
+            1158.0,
+            280.5,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Straight"
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            489.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            309.75,
+            1383.83,
+            332.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            328.5,
+            1383.83,
+            351.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            347.25,
+            1383.83,
+            370.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            366.0,
+            1383.83,
+            388.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            384.75,
+            1383.83,
+            407.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            403.5,
+            1383.83,
+            426.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            422.25,
+            1383.83,
+            445.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            441.0,
+            1383.83,
+            463.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "45": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  02.13 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 2.1323279540438436,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "STRAIGHT MODE",
+          "box": [
+            68.0,
+            1158.0,
+            280.5,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Straight"
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            499.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            309.75,
+            1383.83,
+            332.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            328.5,
+            1383.83,
+            351.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            347.25,
+            1383.83,
+            370.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            366.0,
+            1383.83,
+            388.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            384.75,
+            1383.83,
+            407.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            403.5,
+            1383.83,
+            426.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            422.25,
+            1383.83,
+            445.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            441.0,
+            1383.83,
+            463.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            459.75,
+            1383.83,
+            482.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "46": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  02.18 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 2.1797130196892622,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "STRAIGHT MODE",
+          "box": [
+            68.0,
+            1158.0,
+            280.5,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Straight"
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            509.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            309.75,
+            1383.83,
+            332.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            328.5,
+            1383.83,
+            351.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            347.25,
+            1383.83,
+            370.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            366.0,
+            1383.83,
+            388.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            384.75,
+            1383.83,
+            407.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            403.5,
+            1383.83,
+            426.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            422.25,
+            1383.83,
+            445.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            441.0,
+            1383.83,
+            463.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            459.75,
+            1383.83,
+            482.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            478.5,
+            1383.83,
+            501.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "47": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  02.23 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 2.2270980853346813,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "STRAIGHT MODE",
+          "box": [
+            68.0,
+            1158.0,
+            280.5,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Straight"
+        },
+        {
+          "name": "ers_kw",
+          "text": "ERS-K  -330 kW",
+          "box": [
+            68.0,
+            1230.0,
+            306.0,
+            1251.0
+          ],
+          "column": "ers_kw",
+          "value": -330.0,
+          "format": "+.0f",
+          "unit": " kW",
+          "prefix": "ERS-K  "
+        },
+        {
+          "name": "throttle",
+          "text": "FULL THROTTLE",
+          "box": [
+            68.0,
+            1276.0,
+            256.5,
+            1293.5
+          ],
+          "column": "throttle",
+          "value": 1.0
+        },
+        {
+          "name": "harvest",
+          "text": "HARVEST",
+          "box": [
+            68.0,
+            1440.0,
+            169.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "coast",
+          "text": "COAST",
+          "box": [
+            244.0,
+            1440.0,
+            316.5,
+            1457.5
+          ]
+        },
+        {
+          "name": "deploy",
+          "text": "DEPLOY",
+          "box": [
+            390.0,
+            1440.0,
+            477.0,
+            1457.5
+          ]
+        }
+      ],
+      "graphics": [
+        {
+          "name": "throttle_trace",
+          "box": [
+            277.0,
+            1285.0,
+            519.0,
+            1287.0
+          ]
+        },
+        {
+          "name": "signed_trace_zero",
+          "box": [
+            67.0,
+            1349.0,
+            519.0,
+            1351.0
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            66.0,
+            1347.85,
+            88.75,
+            1354.87
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            84.75,
+            1350.87,
+            107.5,
+            1371.98
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            103.5,
+            1367.98,
+            126.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            122.25,
+            1383.83,
+            145.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            141.0,
+            1383.83,
+            163.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            159.75,
+            1383.83,
+            182.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            178.5,
+            1383.83,
+            201.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            197.25,
+            1383.83,
+            220.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            216.0,
+            1383.83,
+            238.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            234.75,
+            1383.83,
+            257.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            253.5,
+            1383.83,
+            276.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            272.25,
+            1383.83,
+            295.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            291.0,
+            1383.83,
+            313.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            309.75,
+            1383.83,
+            332.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            328.5,
+            1383.83,
+            351.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            347.25,
+            1383.83,
+            370.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            366.0,
+            1383.83,
+            388.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            384.75,
+            1383.83,
+            407.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            403.5,
+            1383.83,
+            426.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            422.25,
+            1383.83,
+            445.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            441.0,
+            1383.83,
+            463.75,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            459.75,
+            1383.83,
+            482.5,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            478.5,
+            1383.83,
+            501.25,
+            1387.83
+          ]
+        },
+        {
+          "name": "ers_trace",
+          "box": [
+            497.25,
+            1383.83,
+            520.0,
+            1387.83
+          ]
+        },
+        {
+          "name": "legend_harvest",
+          "box": [
+            66.0,
+            1423.0,
+            202.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_coast",
+          "box": [
+            242.0,
+            1423.0,
+            342.0,
+            1427.0
+          ]
+        },
+        {
+          "name": "legend_deploy",
+          "box": [
+            388.0,
+            1423.0,
+            517.0,
+            1427.0
+          ]
+        }
+      ],
+      "composited": true
+    },
+    "49": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  02.32 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 2.3218682166255187,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "CORNER MODE",
+          "box": [
+            68.0,
+            1158.0,
+            258.0,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Corner"
+        },
+        {
+          "name": "front_flap_deg",
+          "text": "FRONT  5.0°",
+          "box": [
+            68.0,
+            1384.0,
+            227.5,
+            1402.0
+          ],
+          "column": "front_flap_deg",
+          "value": 4.997084548104956,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "FRONT  "
+        },
+        {
+          "name": "rear_flap_deg",
+          "text": "REAR  7.0°",
+          "box": [
+            344.0,
+            1384.0,
+            489.0,
+            1402.0
+          ],
+          "column": "rear_flap_deg",
+          "value": 7.0,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "REAR  "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "FRONT_angle_rail",
+          "box": [
+            67.0,
+            1443.0,
+            289.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "FRONT_angle_tick",
+          "box": [
+            79.19,
+            1434.0,
+            81.19,
+            1454.0
+          ]
+        },
+        {
+          "name": "FRONT_hinge_reference",
+          "box": [
+            814.03,
+            1103.72,
+            844.03,
+            1105.72
+          ]
+        },
+        {
+          "name": "FRONT_hinge_angle",
+          "box": [
+            814.03,
+            1101.28,
+            843.92,
+            1105.72
+          ],
+          "column": "front_flap_deg",
+          "value": 4.997084548104956
+        },
+        {
+          "name": "REAR_angle_rail",
+          "box": [
+            343.0,
+            1443.0,
+            565.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "REAR_angle_tick",
+          "box": [
+            343.0,
+            1434.0,
+            345.0,
+            1454.0
+          ]
+        },
+        {
+          "name": "REAR_hinge_reference",
+          "box": [
+            256.45,
+            609.12,
+            286.45,
+            611.12
+          ]
+        },
+        {
+          "name": "REAR_hinge_angle",
+          "box": [
+            256.45,
+            605.7,
+            286.24,
+            611.12
+          ],
+          "column": "rear_flap_deg",
+          "value": 7.0
+        }
+      ],
+      "composited": true
+    },
+    "50": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  02.37 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 2.3692532822709373,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "CORNER MODE",
+          "box": [
+            68.0,
+            1158.0,
+            258.0,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Corner"
+        },
+        {
+          "name": "front_flap_deg",
+          "text": "FRONT  7.6°",
+          "box": [
+            68.0,
+            1384.0,
+            227.5,
+            1402.0
+          ],
+          "column": "front_flap_deg",
+          "value": 7.568513119533527,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "FRONT  "
+        },
+        {
+          "name": "rear_flap_deg",
+          "text": "REAR  8.3°",
+          "box": [
+            344.0,
+            1384.0,
+            489.0,
+            1402.0
+          ],
+          "column": "rear_flap_deg",
+          "value": 8.329446064139942,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "REAR  "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "FRONT_angle_rail",
+          "box": [
+            67.0,
+            1443.0,
+            289.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "FRONT_angle_tick",
+          "box": [
+            110.62,
+            1434.0,
+            112.62,
+            1454.0
+          ]
+        },
+        {
+          "name": "FRONT_hinge_reference",
+          "box": [
+            814.2,
+            1103.41,
+            844.2,
+            1105.41
+          ]
+        },
+        {
+          "name": "FRONT_hinge_angle",
+          "box": [
+            814.2,
+            1099.72,
+            843.96,
+            1105.41
+          ],
+          "column": "front_flap_deg",
+          "value": 7.568513119533527
+        },
+        {
+          "name": "REAR_angle_rail",
+          "box": [
+            343.0,
+            1443.0,
+            565.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "REAR_angle_tick",
+          "box": [
+            355.19,
+            1434.0,
+            357.19,
+            1454.0
+          ]
+        },
+        {
+          "name": "REAR_hinge_reference",
+          "box": [
+            256.47,
+            608.97,
+            286.47,
+            610.97
+          ]
+        },
+        {
+          "name": "REAR_hinge_angle",
+          "box": [
+            256.47,
+            604.92,
+            286.17,
+            610.97
+          ],
+          "column": "rear_flap_deg",
+          "value": 8.329446064139942
+        }
+      ],
+      "composited": true
+    },
+    "51": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  02.42 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 2.416638347916356,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "CORNER MODE",
+          "box": [
+            68.0,
+            1158.0,
+            258.0,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Corner"
+        },
+        {
+          "name": "front_flap_deg",
+          "text": "FRONT  11.1°",
+          "box": [
+            68.0,
+            1384.0,
+            242.0,
+            1402.0
+          ],
+          "column": "front_flap_deg",
+          "value": 11.084548104956268,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "FRONT  "
+        },
+        {
+          "name": "rear_flap_deg",
+          "text": "REAR  11.8°",
+          "box": [
+            344.0,
+            1384.0,
+            503.5,
+            1402.0
+          ],
+          "column": "rear_flap_deg",
+          "value": 11.758017492711371,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "REAR  "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "FRONT_angle_rail",
+          "box": [
+            67.0,
+            1443.0,
+            289.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "FRONT_angle_tick",
+          "box": [
+            153.59,
+            1434.0,
+            155.59,
+            1454.0
+          ]
+        },
+        {
+          "name": "FRONT_hinge_reference",
+          "box": [
+            814.46,
+            1103.08,
+            844.46,
+            1105.08
+          ]
+        },
+        {
+          "name": "FRONT_hinge_angle",
+          "box": [
+            814.46,
+            1097.7,
+            843.94,
+            1105.08
+          ],
+          "column": "front_flap_deg",
+          "value": 11.084548104956268
+        },
+        {
+          "name": "REAR_angle_rail",
+          "box": [
+            343.0,
+            1443.0,
+            565.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "REAR_angle_tick",
+          "box": [
+            386.62,
+            1434.0,
+            388.62,
+            1454.0
+          ]
+        },
+        {
+          "name": "REAR_hinge_reference",
+          "box": [
+            256.49,
+            608.81,
+            286.49,
+            610.81
+          ]
+        },
+        {
+          "name": "REAR_hinge_angle",
+          "box": [
+            256.49,
+            603.1,
+            285.9,
+            610.81
+          ],
+          "column": "rear_flap_deg",
+          "value": 11.758017492711371
+        }
+      ],
+      "composited": true
+    },
+    "52": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  02.46 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 2.464023413561775,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "CORNER MODE",
+          "box": [
+            68.0,
+            1158.0,
+            258.0,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Corner"
+        },
+        {
+          "name": "front_flap_deg",
+          "text": "FRONT  14.9°",
+          "box": [
+            68.0,
+            1384.0,
+            242.0,
+            1402.0
+          ],
+          "column": "front_flap_deg",
+          "value": 14.91545189504373,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "FRONT  "
+        },
+        {
+          "name": "rear_flap_deg",
+          "text": "REAR  16.4°",
+          "box": [
+            344.0,
+            1384.0,
+            503.5,
+            1402.0
+          ],
+          "column": "rear_flap_deg",
+          "value": 16.44606413994169,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "REAR  "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "FRONT_angle_rail",
+          "box": [
+            67.0,
+            1443.0,
+            289.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "FRONT_angle_tick",
+          "box": [
+            200.41,
+            1434.0,
+            202.41,
+            1454.0
+          ]
+        },
+        {
+          "name": "FRONT_hinge_reference",
+          "box": [
+            814.78,
+            1102.69,
+            844.78,
+            1104.69
+          ]
+        },
+        {
+          "name": "FRONT_hinge_angle",
+          "box": [
+            814.78,
+            1095.48,
+            843.84,
+            1104.69
+          ],
+          "column": "front_flap_deg",
+          "value": 14.91545189504373
+        },
+        {
+          "name": "REAR_angle_rail",
+          "box": [
+            343.0,
+            1443.0,
+            565.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "REAR_angle_tick",
+          "box": [
+            429.59,
+            1434.0,
+            431.59,
+            1454.0
+          ]
+        },
+        {
+          "name": "REAR_hinge_reference",
+          "box": [
+            256.5,
+            608.73,
+            286.5,
+            610.73
+          ]
+        },
+        {
+          "name": "REAR_hinge_angle",
+          "box": [
+            256.5,
+            600.8,
+            285.36,
+            610.73
+          ],
+          "column": "rear_flap_deg",
+          "value": 16.44606413994169
+        }
+      ],
+      "composited": true
+    },
+    "53": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "sim_time_s",
+          "text": "SIM  02.51 s",
+          "box": [
+            770.0,
+            274.0,
+            944.0,
+            291.5
+          ],
+          "column": "sim_time_s",
+          "value": 2.5114084792071933,
+          "format": "05.2f",
+          "unit": " s",
+          "prefix": "SIM  "
+        },
+        {
+          "name": "mode",
+          "text": "CORNER MODE",
+          "box": [
+            68.0,
+            1158.0,
+            258.0,
+            1186.5
+          ],
+          "column": "mode",
+          "value": "Corner"
+        },
+        {
+          "name": "front_flap_deg",
+          "text": "FRONT  18.4°",
+          "box": [
+            68.0,
+            1384.0,
+            242.0,
+            1402.0
+          ],
+          "column": "front_flap_deg",
+          "value": 18.431486880466473,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "FRONT  "
+        },
+        {
+          "name": "rear_flap_deg",
+          "text": "REAR  21.6°",
+          "box": [
+            344.0,
+            1384.0,
+            503.5,
+            1402.0
+          ],
+          "column": "rear_flap_deg",
+          "value": 21.553935860058306,
+          "format": ".1f",
+          "unit": "°",
+          "prefix": "REAR  "
+        }
+      ],
+      "graphics": [
+        {
+          "name": "FRONT_angle_rail",
+          "box": [
+            67.0,
+            1443.0,
+            289.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "FRONT_angle_tick",
+          "box": [
+            243.38,
+            1434.0,
+            245.38,
+            1454.0
+          ]
+        },
+        {
+          "name": "FRONT_hinge_reference",
+          "box": [
+            815.11,
+            1102.37,
+            845.11,
+            1104.37
+          ]
+        },
+        {
+          "name": "FRONT_hinge_angle",
+          "box": [
+            815.11,
+            1093.52,
+            843.67,
+            1104.37
+          ],
+          "column": "front_flap_deg",
+          "value": 18.431486880466473
+        },
+        {
+          "name": "REAR_angle_rail",
+          "box": [
+            343.0,
+            1443.0,
+            565.0,
+            1445.0
+          ]
+        },
+        {
+          "name": "REAR_angle_tick",
+          "box": [
+            476.41,
+            1434.0,
+            478.41,
+            1454.0
+          ]
+        },
+        {
+          "name": "REAR_hinge_reference",
+          "box": [
+            256.52,
+            608.72,
+            286.52,
+            610.72
+          ]
+        },
+        {
+          "name": "REAR_hinge_angle",
+          "box": [
+            256.52,
+            598.43,
+            284.56,
+            610.72
+          ],
+          "column": "rear_flap_deg",
+          "value": 21.553935860058306
+        }
+      ],
+      "composited": true
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "units": "sRGB hex, interpolated along signed ERS power / 350 kW",
+  "stops": [
+    [-1.0, "#E8F6FF"], [-0.66, "#8FD0FF"], [-0.33, "#1E4FD8"],
+    [-0.10, "#0B1640"], [-0.06, "#0A0A0C"], [0.06, "#0A0A0C"],
+    [0.10, "#3A1A0E"], [0.33, "#C2551C"], [0.66, "#FF8A1F"],
+    [1.0, "#FFF1DC"]
+  ]
+}

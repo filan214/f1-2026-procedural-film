@@ -1,0 +1,65 @@
+{
+  "frame_size": [
+    1080,
+    1920
+  ],
+  "safe_box": [
+    54,
+    250,
+    1026,
+    1500
+  ],
+  "source_table_sha256": "7a64460b09608ba1062f20d2d143a375763b905fb16f7e21ad5847bf9568367a",
+  "frames": {
+    "0": {
+      "labels": [
+        {
+          "name": "simulation_tag",
+          "text": "SIMULATION · ASSUMED AERO",
+          "box": [
+            68.0,
+            274.0,
+            430.5,
+            291.5
+          ]
+        },
+        {
+          "name": "speed_kph",
+          "text": "309 km/h",
+          "box": [
+            68.0,
+            1386.0,
+            204.0,
+            1412.0
+          ],
+          "column": "speed_kph",
+          "value": 308.77992531348923,
+          "format": ".0f",
+          "unit": " km/h",
+          "prefix": ""
+        }
+      ],
+      "graphics": [
+        {
+          "name": "fictional_circuit",
+          "box": [
+            68.0,
+            1273.0,
+            284.0,
+            1307.41
+          ]
+        },
+        {
+          "name": "track_position",
+          "box": [
+            145.32,
+            1301.49,
+            153.32,
+            1309.49
+          ]
+        }
+      ],
+      "composited": true
+    }
+  }
+}

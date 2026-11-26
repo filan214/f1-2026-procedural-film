@@ -1,0 +1,28 @@
+# Python environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Intermediate render sequences, checkpoints & scene caches
+renders/
+
+# Oversized native Blender files (>100 MB; distributed via GitHub Releases)
+*.blend
+*.blend1
+
+# Ephemeral runtime logs, process state & temporary files
+board/*.log
+board/mcp-session.json
+board/queue-*.json
+board/review-frames.ffconcat
+board/build-status.json
+*.partial.*
+*.tmp
+.modeswitch-pass-*
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,37 @@
+time,frame,bar.beat,event,sim value,what
+0.000000,0,1.1,downbeat,10495 rpm,Centred low pulse at loop head
+0.800000,24,1.3,superclip,-26.40 kW,Telemetry transition
+1.600000,48,2.1,front actuator,4.00 deg,Front actuation transient
+1.600000,48,2.1,brake bite,0.0246,Friction contact and pressure onset
+1.633333,49,2.1,rear actuator,7.00 deg,Rear actuation transient
+1.700000,51,2.1,downshift,8 to 7,Matched throttle blip and tooth engagement
+1.933333,58,2.1,downshift,7 to 6,Matched throttle blip and tooth engagement
+2.000000,60,2.2,section opens,-350.00 kW,Telemetry transition
+2.066667,62,2.2,part FRONT FLAP ACTUATOR,-350.00 kW,Telemetry transition
+2.133333,64,2.2,downshift,6 to 5,Matched throttle blip and tooth engagement
+2.433333,73,2.3,downshift,5 to 4,Matched throttle blip and tooth engagement
+2.566667,77,2.3,part STEERING LINKAGE,-222.01 kW,Telemetry transition
+2.866667,86,2.4,downshift,4 to 3,Matched throttle blip and tooth engagement
+2.933333,88,2.4,part ENERGY STORE,-119.74 kW,Telemetry transition
+3.033333,91,2.4,part INVERTER,-99.88 kW,Telemetry transition
+3.100000,93,2.4,part V6 ENGINE,-88.05 kW,Telemetry transition
+3.133333,94,2.4,part MGU-K,-82.51 kW,Telemetry transition
+3.233333,97,3.1,part TURBO / EXHAUST,-67.31 kW,Telemetry transition
+3.266667,98,3.1,part GEARBOX,-62.67 kW,Telemetry transition
+4.000000,120,3.3,telemetry changes,-3.28 kW,Telemetry transition
+4.100000,123,3.3,downshift,3 to 2,Matched throttle blip and tooth engagement
+5.000000,150,4.1,apex,+0.00 kW,Telemetry transition
+5.333333,160,4.2,upshift,2 to 3,Torque cut and engagement
+6.000000,180,4.4,power path,+77.12 kW,Telemetry transition
+6.266667,188,4.4,upshift,3 to 4,Torque cut and engagement
+6.966667,209,5.2,upshift,4 to 5,Torque cut and engagement
+7.000000,210,5.2,exit deploy,+140.81 kW,Motor switching tone follows rear drive
+7.966667,239,5.4,upshift,5 to 6,Torque cut and engagement
+8.400000,252,6.2,front actuator,22.00 deg,Front actuation transient
+8.400000,252,6.2,straight mode,+64.70 kW,Telemetry transition
+8.433333,253,6.2,rear actuator,31.00 deg,Rear actuation transient
+9.200000,276,6.4,store trace,+61.76 kW,Telemetry transition
+9.366667,281,6.4,upshift,6 to 7,Torque cut and engagement
+11.166667,335,7.4,straight taper,+26.35 kW,Assist has eased with rising road speed
+11.200000,336,8.1,clean return,287.93 km/h,Final camera section with continuous machine bed
+12.033333,361,8.3,upshift,7 to 8,Torque cut and engagement
